@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-17T13:43:14.200779+00:00",
-    "price": 0.987102,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions or sell on rallies near the 0.99 level, targeting the nearest support at 0.92 with a stop above 1.02. If price rebounds sharply above 1.05, reassess for a potential short-term bullish swing.",
-    "key_levels": {
-      "support": [
-        "0.92",
-        "0.86"
-      ],
-      "resistance": [
-        "1.05",
-        "1.12"
-      ]
-    },
-    "rsi": 44.31
-  },
-  {
     "timestamp": "2026-10-17T17:10:15.830742+00:00",
     "price": 0.970543,
     "trend_bias": "bearish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 33.35
+  },
+  {
+    "timestamp": "2026-11-29T08:46:33.657436+00:00",
+    "price": 0.645654,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions or tight-range scalps near the 0.60 support, targeting the 0.55 level. If price rebounds sharply above 0.65 with volume, a quick long entry targeting 0.70 could be taken.",
+    "key_levels": {
+      "support": [
+        "0.60",
+        "0.55"
+      ],
+      "resistance": [
+        "0.70",
+        "0.75"
+      ]
+    },
+    "rsi": 32.4
   }
 ]

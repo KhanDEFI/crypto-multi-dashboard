@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-17T13:43:14.200779+00:00",
-    "price": 81386,
-    "trend_bias": "neutral",
-    "trade_plan": "Watch for a break below 80,800 to confirm continuation of the corrective wave; if price holds, consider buying near 80,200 with a target around 82,000. Keep stops tight given the narrow momentum window.",
-    "key_levels": {
-      "support": [
-        "80,800",
-        "80,200"
-      ],
-      "resistance": [
-        "82,000",
-        "82,500"
-      ]
-    },
-    "rsi": 46.02
-  },
-  {
     "timestamp": "2026-10-17T17:10:15.830742+00:00",
     "price": 81146,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 25.71
+  },
+  {
+    "timestamp": "2026-11-29T08:46:33.657436+00:00",
+    "price": 58750,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $58,500 level with targets at the $57,500 and $56,800 supports. If price shows a clear reversal and RSI climbs above 30, a small long entry around $58,200 with a target near $59,500 could be taken.",
+    "key_levels": {
+      "support": [
+        "$57,500",
+        "$56,800"
+      ],
+      "resistance": [
+        "$59,500",
+        "$60,200"
+      ]
+    },
+    "rsi": 24.95
   }
 ]

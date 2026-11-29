@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-17T13:43:14.200779+00:00",
-    "price": 4164.07,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider a short position or sell on pull\u2011backs toward the $4,156 support, targeting the next resistance around $4,245. If price breaks below $4,104 the bias shifts to deeper downside. Keep stops just above the nearest support level.",
-    "key_levels": {
-      "support": [
-        "$4,156.14",
-        "$4,104.56"
-      ],
-      "resistance": [
-        "$4,245.94",
-        "$4,297.52"
-      ]
-    },
-    "rsi": 45.02
-  },
-  {
     "timestamp": "2026-10-17T17:10:15.830742+00:00",
     "price": 4164.07,
     "trend_bias": "bearish",
@@ -2818,6 +2801,23 @@
     "price": 3654.55,
     "trend_bias": "bullish",
     "trade_plan": "Enter a short position near the current price with a target at the first weekly support of $3,646.27 and a stop loss above the nearest resistance at $3,789.81. Monitor real yield spreads and DXY for confirmation; if yields rise sharply, consider exiting early.",
+    "key_levels": {
+      "support": [
+        "$3,646.27",
+        "$3,391.11"
+      ],
+      "resistance": [
+        "$3,789.81",
+        "$4,044.97"
+      ]
+    },
+    "rsi": 38.22
+  },
+  {
+    "timestamp": "2026-11-29T00:38:16.490480+00:00",
+    "price": 3654.55,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider a short position near the current price or the upper resistance around $3,789.81, targeting the nearest weekly support at $3,646.27. Manage the trade with a stop above $3,800 to limit downside if momentum reverses.",
     "key_levels": {
       "support": [
         "$3,646.27",

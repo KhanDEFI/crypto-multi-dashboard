@@ -1,13 +1,13 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3686.69,
-  "change_24h": 0.88,
+  "price": 3653.05,
+  "change_24h": -0.04,
   "market_cap": 0,
-  "rsi": 40.65,
+  "rsi": 38.15,
   "analysis": {
-    "elliott_wave": "Gold is not evaluated via Elliott Wave; no wave count applied.",
-    "momentum": "Price is modestly higher (+0.88%) with RSI at 40.65, indicating slight upward bias but still near neutral momentum.",
+    "elliott_wave": "N/A - Gold is not analyzed with Elliott Wave in this context",
+    "momentum": "Price is flat with a -0.04% 24h change and RSI at 38.15, indicating slight weakness but still above oversold levels",
     "key_levels": {
       "support": [
         "$3,590.32",
@@ -18,10 +18,10 @@
         "$3,853.55"
       ]
     },
-    "trend_bias": "neutral",
-    "trade_plan": "Given the modest upside and a sell signal on TradingView, consider a short position near the current price with a target at the first weekly support $3,590.32 and a stop loss above the nearest resistance $3,754.05. Monitor macro cues; if real yields rise sharply, bias may shift lower.",
-    "risk_note": "A sudden spike in safe\u2011haven demand or a dovish shift in Fed policy could push gold back above $3,754, invalidating the short bias.",
+    "trend_bias": "bearish",
+    "trade_plan": "Given the TradingView SELL signal and marginal downside bias, consider short positions near the $3,590 support with a target around $3,490. Hold for 24\u201148 hours and exit if price rebounds toward $3,750 resistance.",
+    "risk_note": "Watch for a sudden rally if US real yields drop or safe\u2011haven demand spikes, which could invalidate the short bias.",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-11-30T00:14:34.225323+00:00"
+  "updated_at": "2026-11-30T08:30:19.856249+00:00"
 }

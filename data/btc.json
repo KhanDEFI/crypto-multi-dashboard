@@ -1,26 +1,26 @@
 {
   "symbol": "BTC",
   "name": "Bitcoin",
-  "price": 60059,
-  "change_24h": 1.29,
-  "market_cap": 1208471775367.793,
-  "rsi": 29.46,
+  "price": 59458,
+  "change_24h": 1.14,
+  "market_cap": 1196175449187.8835,
+  "rsi": 28.01,
   "analysis": {
-    "elliott_wave": "BTC appears to be in a corrective wave 2 of an impulse, forming a shallow zigzag after the recent rally.",
-    "momentum": "Price is modestly higher (+1.29%) while RSI is deep in oversold territory (29.46), indicating lingering bullish momentum but potential for a short-term bounce.",
+    "elliott_wave": "BTC appears to be in a corrective wave, likely wave 2 of an impulse or a B\u2011wave of a larger ABC correction, as price is still below recent highs while RSI is deep oversold.",
+    "momentum": "Price is modestly higher (+1.14%) but RSI at 28 signals weak bullish momentum and potential for further downside before a reversal.",
     "key_levels": {
       "support": [
-        "58,800",
-        "57,500"
+        "$57,800",
+        "$56,500"
       ],
       "resistance": [
-        "61,200",
-        "62,500"
+        "$60,500",
+        "$62,000"
       ]
     },
-    "trend_bias": "bullish",
-    "trade_plan": "Consider entering a long position near the 58,800 support with a target around 61,200. Use a stop loss just below 57,500 to manage risk. Monitor RSI for a rebound above 35 as confirmation.",
-    "risk_note": "A sudden sell-off triggered by macro news could push BTC below 57,500, invalidating the bullish bias."
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions or tight\u2011stop longs near the $60,500 resistance, targeting the $57,800 support. If price breaks above $60,500 with volume, flip to a long targeting $62,000, but keep stops below $59,800.",
+    "risk_note": "A sudden bullish catalyst could push price above $61,000, invalidating the short bias and triggering a rapid rally."
   },
-  "updated_at": "2026-11-30T00:14:34.225323+00:00"
+  "updated_at": "2026-11-30T08:30:19.856249+00:00"
 }

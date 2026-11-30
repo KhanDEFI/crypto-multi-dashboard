@@ -1,13 +1,13 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3653.05,
-  "change_24h": -0.04,
+  "price": 3626.67,
+  "change_24h": -0.76,
   "market_cap": 0,
-  "rsi": 38.15,
+  "rsi": 36.91,
   "analysis": {
-    "elliott_wave": "N/A - Gold is not analyzed with Elliott Wave in this context",
-    "momentum": "Price is flat with a -0.04% 24h change and RSI at 38.15, indicating slight weakness but still above oversold levels",
+    "elliott_wave": "Gold is not evaluated under Elliott Wave; no wave count applicable.",
+    "momentum": "Price is down 0.76% with RSI at 36.9, indicating weakening momentum but not yet oversold.",
     "key_levels": {
       "support": [
         "$3,590.32",
@@ -19,9 +19,9 @@
       ]
     },
     "trend_bias": "bearish",
-    "trade_plan": "Given the TradingView SELL signal and marginal downside bias, consider short positions near the $3,590 support with a target around $3,490. Hold for 24\u201148 hours and exit if price rebounds toward $3,750 resistance.",
+    "trade_plan": "Consider short positions or protective puts if price breaks below the nearest support at $3,590.32, targeting the next support around $3,490.8. If price rebounds above $3,620, watch for a quick scalp toward $3,654 before resistance.",
     "risk_note": "Watch for a sudden rally if US real yields drop or safe\u2011haven demand spikes, which could invalidate the short bias.",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-11-30T08:30:19.856249+00:00"
+  "updated_at": "2026-11-30T22:33:43.276160+00:00"
 }

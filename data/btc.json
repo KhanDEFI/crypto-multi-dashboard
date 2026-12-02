@@ -1,26 +1,26 @@
 {
   "symbol": "BTC",
   "name": "Bitcoin",
-  "price": 61204,
-  "change_24h": 2.69,
-  "market_cap": 1231366440961.212,
-  "rsi": 36.02,
+  "price": 59553,
+  "change_24h": -2.73,
+  "market_cap": 1198202378728.6716,
+  "rsi": 28.44,
   "analysis": {
-    "elliott_wave": "Likely in Wave 3 of an impulse, extending the prior uptrend after a modest corrective dip.",
-    "momentum": "Price is rising with a 2.69% gain, but RSI at 36 suggests weakening momentum and potential for a short-term pullback.",
+    "elliott_wave": "BTC appears to be in a corrective wave, likely wave 2 of a larger impulse, as price is retracing from recent highs while RSI remains oversold",
+    "momentum": "Price is declining with a -2.73% 24h change and RSI at 28.44, indicating weak momentum and potential short\u2011term buying pressure",
     "key_levels": {
       "support": [
-        "60,800",
-        "60,300"
+        "$57,800",
+        "$56,500"
       ],
       "resistance": [
-        "61,500",
-        "62,000"
+        "$60,500",
+        "$62,200"
       ]
     },
-    "trend_bias": "bullish",
-    "trade_plan": "Enter long near the 60,800 support with a target around 61,500. If price breaks below 60,300, consider exiting or flipping to a short stance.",
-    "risk_note": "Watch for a rapid RSI rebound above 45, which could signal a stronger correction and invalidate the bullish bias."
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $60,500 resistance with tight stops above $61,200, or buy on dips near $57,800 with targets around $60,500. Monitor RSI for a rebound signal within 24\u201148h",
+    "risk_note": "A sudden bullish catalyst or break above $61,200 could invalidate the short bias and trigger a rapid reversal"
   },
-  "updated_at": "2026-12-01T11:50:04.484283+00:00"
+  "updated_at": "2026-12-02T10:51:58.718609+00:00"
 }

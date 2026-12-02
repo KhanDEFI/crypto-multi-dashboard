@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-18T11:04:09.213978+00:00",
-    "price": 2413.74,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term sell\u2011stop at the nearest support (~$2,380) with a target near the next resistance (~$2,440). If price breaks above $2,470, flip to a bullish stance with a stop at $2,440.",
-    "key_levels": {
-      "support": [
-        "2,380.00",
-        "2,350.00"
-      ],
-      "resistance": [
-        "2,440.00",
-        "2,470.00"
-      ]
-    },
-    "rsi": 38.64
-  },
-  {
     "timestamp": "2026-10-18T14:34:23.196063+00:00",
     "price": 2368.79,
     "trend_bias": "bearish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 36.0
+  },
+  {
+    "timestamp": "2026-12-02T10:51:58.718609+00:00",
+    "price": 1663.52,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $1,700 resistance with tight stops around $1,720, or buy on dips near $1,620 targeting the $1,700 level. Monitor price action for a reversal signal within the next 24\u201148h.",
+    "key_levels": {
+      "support": [
+        "$1,620",
+        "$1,580"
+      ],
+      "resistance": [
+        "$1,700",
+        "$1,750"
+      ]
+    },
+    "rsi": 29.79
   }
 ]

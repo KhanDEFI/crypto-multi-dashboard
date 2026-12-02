@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-18T14:34:23.196063+00:00",
-    "price": 4164.07,
-    "trend_bias": "neutral",
-    "trade_plan": "Given the neutral momentum and TradingView SELL signal, consider a short position near the upper support at $4,164 with a target around $4,104. Watch for a bounce back to $4,245 if price breaks above resistance. Keep position size modest due to limited directional conviction.",
-    "key_levels": {
-      "support": [
-        "$4,156.14",
-        "$4,104.56"
-      ],
-      "resistance": [
-        "$4,245.94",
-        "$4,297.52"
-      ]
-    },
-    "rsi": 45.02
-  },
-  {
     "timestamp": "2026-10-18T18:05:35.944803+00:00",
     "price": 4164.07,
     "trend_bias": "neutral",
@@ -2829,5 +2812,22 @@
       ]
     },
     "rsi": 39.75
+  },
+  {
+    "timestamp": "2026-12-02T10:51:58.718609+00:00",
+    "price": 3629.65,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider a short position near the current price, targeting the nearest support at $3,590.32 with a stop just above the next resistance $3,754.05. Manage the trade over the next 24\u201148 hours based on price action and any macro shifts.",
+    "key_levels": {
+      "support": [
+        "$3,590.32",
+        "$3,490.82"
+      ],
+      "resistance": [
+        "$3,754.05",
+        "$3,853.55"
+      ]
+    },
+    "rsi": 37.95
   }
 ]

@@ -2,24 +2,6 @@
   "btc": {
     "evaluations": [
       {
-        "prediction_time": "2026-11-19T13:05:51.763287+00:00",
-        "price_at_prediction": 63791,
-        "price_now": 61745,
-        "price_change_pct": -3.21,
-        "predicted_bias": "neutral",
-        "actual_direction": "bearish",
-        "verdict": "INCORRECT",
-        "trade_plan": "Target the nearest support around $62,800 with a stop just above $63,200; if price rebounds toward $64,500, consider a small long entry with a tight stop at $63,900. Monitor RSI for a bounce above 30 as a trigger for entry.",
-        "levels_hit": [
-          {
-            "level": "$62,800",
-            "type": "support",
-            "hit": true
-          }
-        ],
-        "hours_elapsed": 22.6
-      },
-      {
         "prediction_time": "2026-11-19T21:33:30.572117+00:00",
         "price_at_prediction": 61511,
         "price_now": 58397,
@@ -498,37 +480,42 @@
           }
         ],
         "hours_elapsed": 23.0
-      }
-    ],
-    "stats": {
-      "total": 30,
-      "correct": 15,
-      "partial": 0,
-      "incorrect": 15,
-      "accuracy_pct": 50.0,
-      "updated_at": "2026-12-02T10:52:02.790986+00:00"
-    }
-  },
-  "eth": {
-    "evaluations": [
+      },
       {
-        "prediction_time": "2026-11-19T13:05:51.763287+00:00",
-        "price_at_prediction": 1806.36,
-        "price_now": 1749.41,
-        "price_change_pct": -3.15,
-        "predicted_bias": "bullish",
+        "prediction_time": "2026-12-02T10:51:58.718609+00:00",
+        "price_at_prediction": 59553,
+        "price_now": 51927,
+        "price_change_pct": -12.81,
+        "predicted_bias": "bearish",
         "actual_direction": "bearish",
-        "verdict": "INCORRECT",
-        "trade_plan": "Enter long near the $1,770 support if price holds above $1,760, targeting the nearest resistance at $1,830 within 24\u201148h. Consider scaling out half the position near $1,800 and the remainder near $1,830. Adjust stop to break of $1,740.",
+        "verdict": "CORRECT",
+        "trade_plan": "Consider short positions near the $60,500 resistance with tight stops above $61,200, or buy on dips near $57,800 with targets around $60,500. Monitor RSI for a rebound signal within 24\u201148h",
         "levels_hit": [
           {
-            "level": "$1,770.00",
+            "level": "$57,800",
+            "type": "support",
+            "hit": true
+          },
+          {
+            "level": "$56,500",
             "type": "support",
             "hit": true
           }
         ],
-        "hours_elapsed": 22.6
-      },
+        "hours_elapsed": 26.5
+      }
+    ],
+    "stats": {
+      "total": 30,
+      "correct": 16,
+      "partial": 0,
+      "incorrect": 14,
+      "accuracy_pct": 53.3,
+      "updated_at": "2026-12-03T13:24:18.999011+00:00"
+    }
+  },
+  "eth": {
+    "evaluations": [
       {
         "prediction_time": "2026-11-19T21:33:30.572117+00:00",
         "price_at_prediction": 1742.54,
@@ -957,31 +944,42 @@
         "trade_plan": "Consider a short\u2011term long position near the $1,660 support with a target around $1,750, using a tight stop just below $1,620. If price breaks below $1,620, shift to a defensive short stance.",
         "levels_hit": [],
         "hours_elapsed": 23.0
+      },
+      {
+        "prediction_time": "2026-12-02T10:51:58.718609+00:00",
+        "price_at_prediction": 1663.52,
+        "price_now": 1524.91,
+        "price_change_pct": -8.33,
+        "predicted_bias": "bearish",
+        "actual_direction": "bearish",
+        "verdict": "CORRECT",
+        "trade_plan": "Consider short positions near the $1,700 resistance with tight stops around $1,720, or buy on dips near $1,620 targeting the $1,700 level. Monitor price action for a reversal signal within the next 24\u201148h.",
+        "levels_hit": [
+          {
+            "level": "$1,620",
+            "type": "support",
+            "hit": true
+          },
+          {
+            "level": "$1,580",
+            "type": "support",
+            "hit": true
+          }
+        ],
+        "hours_elapsed": 26.5
       }
     ],
     "stats": {
       "total": 30,
-      "correct": 14,
+      "correct": 15,
       "partial": 4,
-      "incorrect": 12,
-      "accuracy_pct": 46.7,
-      "updated_at": "2026-12-02T10:52:02.790986+00:00"
+      "incorrect": 11,
+      "accuracy_pct": 50.0,
+      "updated_at": "2026-12-03T13:24:18.999011+00:00"
     }
   },
   "sui": {
     "evaluations": [
-      {
-        "prediction_time": "2026-11-19T13:05:51.763287+00:00",
-        "price_at_prediction": 0.730719,
-        "price_now": 0.685126,
-        "price_change_pct": -6.24,
-        "predicted_bias": "neutral",
-        "actual_direction": "bearish",
-        "verdict": "INCORRECT",
-        "trade_plan": "Consider a short\u2011term scalp near the 0.73 level with a stop just above 0.78; if price breaks below 0.68, look for a deeper pullback and potential re\u2011entry near 0.65. Monitor RSI for signs of reversal.",
-        "levels_hit": [],
-        "hours_elapsed": 22.6
-      },
       {
         "prediction_time": "2026-11-19T21:33:30.572117+00:00",
         "price_at_prediction": 0.701067,
@@ -1341,37 +1339,37 @@
         "trade_plan": "Enter long near the $0.62 support with a target around $0.72. If price breaks above $0.72, consider extending the target to $0.78. Use a stop loss just below $0.58.",
         "levels_hit": [],
         "hours_elapsed": 23.0
-      }
-    ],
-    "stats": {
-      "total": 30,
-      "correct": 9,
-      "partial": 2,
-      "incorrect": 19,
-      "accuracy_pct": 30.0,
-      "updated_at": "2026-12-02T10:52:02.790986+00:00"
-    }
-  },
-  "xau": {
-    "evaluations": [
+      },
       {
-        "prediction_time": "2026-11-19T13:05:51.763287+00:00",
-        "price_at_prediction": 3716.4,
-        "price_now": 3584.12,
-        "price_change_pct": -3.56,
+        "prediction_time": "2026-12-02T10:51:58.718609+00:00",
+        "price_at_prediction": 0.666224,
+        "price_now": 0.610436,
+        "price_change_pct": -8.37,
         "predicted_bias": "bearish",
         "actual_direction": "bearish",
         "verdict": "CORRECT",
-        "trade_plan": "Given the oversold RSI and strong sell signal, consider short positions near the current price with a target around the first weekly support at $3,664.04. If price rebounds sharply, look for a quick long entry targeting the next resistance at $3,772.26.",
+        "trade_plan": "Consider short positions near the 0.62 support with a target around 0.58, or a tight scalp if price rebounds to the 0.71 resistance. Use tight stops above the recent swing high.",
         "levels_hit": [
           {
-            "level": "$3,664.04",
+            "level": "0.62",
             "type": "support",
             "hit": true
           }
         ],
-        "hours_elapsed": 22.6
-      },
+        "hours_elapsed": 26.5
+      }
+    ],
+    "stats": {
+      "total": 30,
+      "correct": 10,
+      "partial": 2,
+      "incorrect": 18,
+      "accuracy_pct": 33.3,
+      "updated_at": "2026-12-03T13:24:18.999011+00:00"
+    }
+  },
+  "xau": {
+    "evaluations": [
       {
         "prediction_time": "2026-11-19T21:33:30.572117+00:00",
         "price_at_prediction": 3632.39,
@@ -1737,15 +1735,33 @@
         "trade_plan": "Consider initiating a short position near the upper resistance around $3,750 with a target around the primary support at $3,590. Manage the trade with a stop just above $3,800. Monitor for reversal candlesticks before entry.",
         "levels_hit": [],
         "hours_elapsed": 23.0
+      },
+      {
+        "prediction_time": "2026-12-02T10:51:58.718609+00:00",
+        "price_at_prediction": 3629.65,
+        "price_now": 3762.7,
+        "price_change_pct": 3.67,
+        "predicted_bias": "bearish",
+        "actual_direction": "bullish",
+        "verdict": "INCORRECT",
+        "trade_plan": "Consider a short position near the current price, targeting the nearest support at $3,590.32 with a stop just above the next resistance $3,754.05. Manage the trade over the next 24\u201148 hours based on price action and any macro shifts.",
+        "levels_hit": [
+          {
+            "level": "$3,754.05",
+            "type": "resistance",
+            "hit": true
+          }
+        ],
+        "hours_elapsed": 26.5
       }
     ],
     "stats": {
       "total": 30,
-      "correct": 10,
+      "correct": 9,
       "partial": 11,
-      "incorrect": 9,
-      "accuracy_pct": 33.3,
-      "updated_at": "2026-12-02T10:52:02.790986+00:00"
+      "incorrect": 10,
+      "accuracy_pct": 30.0,
+      "updated_at": "2026-12-03T13:24:18.999011+00:00"
     }
   }
 }

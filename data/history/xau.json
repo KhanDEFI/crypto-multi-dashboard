@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-18T18:05:35.944803+00:00",
-    "price": 4164.07,
-    "trend_bias": "neutral",
-    "trade_plan": "Given the SELL signal and near\u2011neutral RSI, consider a short position targeting the nearest support at $4,156.14 with a tight stop above $4,170. If price rebounds, flip to a long bias aiming for the first resistance at $4,245.94. Monitor macro cues for rapid shifts.",
-    "key_levels": {
-      "support": [
-        "$4,156.14",
-        "$4,104.56"
-      ],
-      "resistance": [
-        "$4,245.94",
-        "$4,297.52"
-      ]
-    },
-    "rsi": 45.02
-  },
-  {
     "timestamp": "2026-10-18T20:42:34.532564+00:00",
     "price": 4164.07,
     "trend_bias": "bearish",
@@ -2829,5 +2812,22 @@
       ]
     },
     "rsi": 37.95
+  },
+  {
+    "timestamp": "2026-12-03T13:24:15.067292+00:00",
+    "price": 3762.7,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short\u2011term long position if price breaks above the first resistance at $3,853.55 with confirmation on volume, targeting the next resistance near $4,116.78. If price fails and drops back below the primary support at $3,754.05, look for a short with a stop just above $3,853.55.",
+    "key_levels": {
+      "support": [
+        "$3,754.05",
+        "$3,590.32"
+      ],
+      "resistance": [
+        "$3,853.55",
+        "$4,116.78"
+      ]
+    },
+    "rsi": 47.83
   }
 ]

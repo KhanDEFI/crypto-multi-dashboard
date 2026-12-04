@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-18T18:05:35.944803+00:00",
-    "price": 81173,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term scalp or tight range trade, targeting the near support around $80,500 with a stop above $81,500. If price breaks above $81,500, look for a quick upside to $82,200, otherwise manage the short position.",
-    "key_levels": {
-      "support": [
-        "80,500",
-        "79,800"
-      ],
-      "resistance": [
-        "81,500",
-        "82,200"
-      ]
-    },
-    "rsi": 45.23
-  },
-  {
     "timestamp": "2026-10-18T20:42:34.532564+00:00",
     "price": 80782,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 17.31
+  },
+  {
+    "timestamp": "2026-12-04T08:36:38.857504+00:00",
+    "price": 51472,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $49,800 support with tight stops above $50,500, targeting the $48,500 level. If price rebounds sharply above $51,500, flip to a small long targeting $53,200.",
+    "key_levels": {
+      "support": [
+        "$49,800",
+        "$48,500"
+      ],
+      "resistance": [
+        "$53,200",
+        "$55,000"
+      ]
+    },
+    "rsi": 16.82
   }
 ]

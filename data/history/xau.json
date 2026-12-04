@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-18T20:42:34.532564+00:00",
-    "price": 4164.07,
-    "trend_bias": "bearish",
-    "trade_plan": "Given the SELL signal and modest downside bias, consider short positions near the $4,160 level with a target around $4,104. If price rebounds to $4,245, consider exiting or flipping to a short near that resistance. Keep stops just above $4,170 to limit risk.",
-    "key_levels": {
-      "support": [
-        "$4,156.14",
-        "$4,104.56"
-      ],
-      "resistance": [
-        "$4,245.94",
-        "$4,297.52"
-      ]
-    },
-    "rsi": 45.02
-  },
-  {
     "timestamp": "2026-10-18T23:12:14.179380+00:00",
     "price": 4178.39,
     "trend_bias": "neutral",
@@ -2829,5 +2812,22 @@
       ]
     },
     "rsi": 47.83
+  },
+  {
+    "timestamp": "2026-12-04T08:36:38.857504+00:00",
+    "price": 3647.48,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $3,590 support if price holds, targeting the next resistance around $3,754. If price breaks below $3,590, look for a deeper sell-off toward $3,490. Maintain tight stops above recent highs.",
+    "key_levels": {
+      "support": [
+        "$3,590.32",
+        "$3,490.82"
+      ],
+      "resistance": [
+        "$3,754.05",
+        "$3,853.55"
+      ]
+    },
+    "rsi": 41.1
   }
 ]

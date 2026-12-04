@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-18T18:05:35.944803+00:00",
-    "price": 2369.48,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider buying near the $2,300 support with a tight stop just below $2,250; target the nearest resistance around $2,420. If price breaks below $2,250, shift to a short bias targeting $2,200.",
-    "key_levels": {
-      "support": [
-        "$2,300",
-        "$2,250"
-      ],
-      "resistance": [
-        "$2,420",
-        "$2,470"
-      ]
-    },
-    "rsi": 34.92
-  },
-  {
     "timestamp": "2026-10-18T20:42:34.532564+00:00",
     "price": 2345.2,
     "trend_bias": "bearish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 22.08
+  },
+  {
+    "timestamp": "2026-12-04T08:36:38.857504+00:00",
+    "price": 1560.2,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider entering a short position near the 1520 support if price breaks below with confirmation, targeting the 1500 level. Alternatively, a small long position could be placed near 1520 expecting a bounce toward 1580 if RSI rebounds.",
+    "key_levels": {
+      "support": [
+        "1520.00",
+        "1500.00"
+      ],
+      "resistance": [
+        "1580.00",
+        "1600.00"
+      ]
+    },
+    "rsi": 23.44
   }
 ]

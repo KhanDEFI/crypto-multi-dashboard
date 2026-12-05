@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-19T01:16:28.013226+00:00",
-    "price": 2419.06,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term scalp near the $2,460 resistance with a tight stop below $2,430. If price breaks below $2,350, look for a short entry targeting $2,300.",
-    "key_levels": {
-      "support": [
-        "$2,350.00",
-        "$2,300.00"
-      ],
-      "resistance": [
-        "$2,460.00",
-        "$2,500.00"
-      ]
-    },
-    "rsi": 39.35
-  },
-  {
     "timestamp": "2026-10-19T06:17:17.781304+00:00",
     "price": 2430.3,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 17.48
+  },
+  {
+    "timestamp": "2026-12-05T09:03:19.437825+00:00",
+    "price": 1408.16,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short\u2011term scalps on pull\u2011backs to the $1,350 support with tight stops above $1,380; if price holds above $1,380, look for a reversal entry near $1,460 resistance with a target around $1,520",
+    "key_levels": {
+      "support": [
+        "$1,350.00",
+        "$1,300.00"
+      ],
+      "resistance": [
+        "$1,460.00",
+        "$1,500.00"
+      ]
+    },
+    "rsi": 17.71
   }
 ]

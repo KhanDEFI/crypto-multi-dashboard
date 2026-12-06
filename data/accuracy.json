@@ -2,18 +2,6 @@
   "btc": {
     "evaluations": [
       {
-        "prediction_time": "2026-11-20T20:17:53.753866+00:00",
-        "price_at_prediction": 58397,
-        "price_now": 60187,
-        "price_change_pct": 3.07,
-        "predicted_bias": "bearish",
-        "actual_direction": "bullish",
-        "verdict": "INCORRECT",
-        "trade_plan": "Consider short positions targeting the $55,800 support, with a stop just above $60,200 resistance. If price rebounds sharply above $60,200, flip to a quick long targeting $62,000.",
-        "levels_hit": [],
-        "hours_elapsed": 21.2
-      },
-      {
         "prediction_time": "2026-11-21T02:13:31.184592+00:00",
         "price_at_prediction": 58975,
         "price_now": 60177,
@@ -492,37 +480,31 @@
         "trade_plan": "Consider short positions near the $45,200 resistance with tight stops above $45,800, or long entries near $42,800 support targeting $45,200 if reversal signs appear. Monitor price action closely over the next 24\u201148h.",
         "levels_hit": [],
         "hours_elapsed": 23.1
+      },
+      {
+        "prediction_time": "2026-12-05T09:03:19.437825+00:00",
+        "price_at_prediction": 45092,
+        "price_now": 43622,
+        "price_change_pct": -3.26,
+        "predicted_bias": "bearish",
+        "actual_direction": "bearish",
+        "verdict": "CORRECT",
+        "trade_plan": "Consider short positions near the $45,100 level with tight stops above $46,500. If price rebounds to the $46,500 resistance, look for a quick scalp long with a target near $48,200. Monitor for reversal candles as entry signals.",
+        "levels_hit": [],
+        "hours_elapsed": 22.5
       }
     ],
     "stats": {
       "total": 30,
-      "correct": 16,
+      "correct": 17,
       "partial": 0,
-      "incorrect": 14,
-      "accuracy_pct": 53.3,
-      "updated_at": "2026-12-06T00:03:36.545806+00:00"
+      "incorrect": 13,
+      "accuracy_pct": 56.7,
+      "updated_at": "2026-12-06T07:30:59.218519+00:00"
     }
   },
   "eth": {
     "evaluations": [
-      {
-        "prediction_time": "2026-11-20T20:17:53.753866+00:00",
-        "price_at_prediction": 1607.9,
-        "price_now": 1683.81,
-        "price_change_pct": 4.72,
-        "predicted_bias": "bearish",
-        "actual_direction": "bullish",
-        "verdict": "INCORRECT",
-        "trade_plan": "Consider short positions near the $1,660 resistance with tight stops around $1,680, targeting the nearest support at $1,540. If price stabilizes above $1,660, flip to a bullish breakout trade targeting $1,720.",
-        "levels_hit": [
-          {
-            "level": "$1,660",
-            "type": "resistance",
-            "hit": true
-          }
-        ],
-        "hours_elapsed": 21.2
-      },
       {
         "prediction_time": "2026-11-21T02:13:31.184592+00:00",
         "price_at_prediction": 1624.77,
@@ -945,31 +927,31 @@
         "trade_plan": "Consider short\u2011term long positions near the $1,300 support with tight stops above $1,320, targeting the $1,450 resistance if reversal signs appear; alternatively, stay flat if volatility spikes",
         "levels_hit": [],
         "hours_elapsed": 23.1
+      },
+      {
+        "prediction_time": "2026-12-05T09:03:19.437825+00:00",
+        "price_at_prediction": 1408.16,
+        "price_now": 1387.83,
+        "price_change_pct": -1.44,
+        "predicted_bias": "bearish",
+        "actual_direction": "bearish",
+        "verdict": "CORRECT",
+        "trade_plan": "Consider short\u2011term scalps on pull\u2011backs to the $1,350 support with tight stops above $1,380; if price holds above $1,380, look for a reversal entry near $1,460 resistance with a target around $1,520",
+        "levels_hit": [],
+        "hours_elapsed": 22.5
       }
     ],
     "stats": {
       "total": 30,
-      "correct": 15,
+      "correct": 16,
       "partial": 4,
-      "incorrect": 11,
-      "accuracy_pct": 50.0,
-      "updated_at": "2026-12-06T00:03:36.545806+00:00"
+      "incorrect": 10,
+      "accuracy_pct": 53.3,
+      "updated_at": "2026-12-06T07:30:59.218519+00:00"
     }
   },
   "sui": {
     "evaluations": [
-      {
-        "prediction_time": "2026-11-20T20:17:53.753866+00:00",
-        "price_at_prediction": 0.640577,
-        "price_now": 0.649212,
-        "price_change_pct": 1.35,
-        "predicted_bias": "bearish",
-        "actual_direction": "bullish",
-        "verdict": "INCORRECT",
-        "trade_plan": "Consider short positions near the 0.64 level with targets at the identified support zones, or wait for a bounce above 0.70 for a potential reversal entry. Use tight stops just above resistance to manage risk.",
-        "levels_hit": [],
-        "hours_elapsed": 21.2
-      },
       {
         "prediction_time": "2026-11-21T02:13:31.184592+00:00",
         "price_at_prediction": 0.646392,
@@ -1329,31 +1311,31 @@
         "trade_plan": "Consider short positions or tight\u2011stop longs near the 0.55 level, targeting the nearest support around $0.45 with a stop above $0.60. Monitor for any reversal candlestick pattern before entering.",
         "levels_hit": [],
         "hours_elapsed": 23.1
+      },
+      {
+        "prediction_time": "2026-12-05T09:03:19.437825+00:00",
+        "price_at_prediction": 0.568376,
+        "price_now": 0.567488,
+        "price_change_pct": -0.16,
+        "predicted_bias": "bearish",
+        "actual_direction": "neutral",
+        "verdict": "PARTIAL",
+        "trade_plan": "Consider short-term buying near the 0.48 support with a tight stop just below 0.44, targeting the nearest resistance at 0.62. If price breaks above 0.62 convincingly, flip to a small long position aiming for 0.68.",
+        "levels_hit": [],
+        "hours_elapsed": 22.5
       }
     ],
     "stats": {
       "total": 30,
       "correct": 9,
-      "partial": 2,
-      "incorrect": 19,
+      "partial": 3,
+      "incorrect": 18,
       "accuracy_pct": 30.0,
-      "updated_at": "2026-12-06T00:03:36.545806+00:00"
+      "updated_at": "2026-12-06T07:30:59.218519+00:00"
     }
   },
   "xau": {
     "evaluations": [
-      {
-        "prediction_time": "2026-11-20T11:44:00.573655+00:00",
-        "price_at_prediction": 3584.12,
-        "price_now": 3533.36,
-        "price_change_pct": -1.42,
-        "predicted_bias": "bearish",
-        "actual_direction": "bearish",
-        "verdict": "CORRECT",
-        "trade_plan": "Consider short positions or protective puts if price breaks below the weekly support at $3,367.60, targeting the next resistance at $3,664.04. If price rebounds above $3,500 with volume, a quick scalp long to $3,664.04 could be taken, but keep stops tight.",
-        "levels_hit": [],
-        "hours_elapsed": 22.1
-      },
       {
         "prediction_time": "2026-11-20T20:17:53.753866+00:00",
         "price_at_prediction": 3518.86,
@@ -1731,6 +1713,18 @@
         "trade_plan": "Watch for a break above the $3,850 resistance for a potential short\u2011term bullish swing; if price falls back below $3,760, consider a sell on weakness targeting the $3,590 support. Maintain tight stops given the narrow range.",
         "levels_hit": [],
         "hours_elapsed": 24.0
+      },
+      {
+        "prediction_time": "2026-12-05T09:03:19.437825+00:00",
+        "price_at_prediction": 3795.67,
+        "price_now": 3795.67,
+        "price_change_pct": 0.0,
+        "predicted_bias": "neutral",
+        "actual_direction": "neutral",
+        "verdict": "CORRECT",
+        "trade_plan": "Consider a short\u2011term long position if price breaks and holds above the nearest resistance at $3,853.55 with a stop just below the current price. If price reverses toward the weekly support at $3,754.05, look for a quick scalp short with a stop above $3,795.67. Monitor price action closely over the next 24\u201148 hours.",
+        "levels_hit": [],
+        "hours_elapsed": 22.5
       }
     ],
     "stats": {
@@ -1739,7 +1733,7 @@
       "partial": 10,
       "incorrect": 11,
       "accuracy_pct": 30.0,
-      "updated_at": "2026-12-06T00:03:36.545806+00:00"
+      "updated_at": "2026-12-06T07:30:59.218519+00:00"
     }
   }
 }

@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-19T14:40:27.444943+00:00",
-    "price": 81880,
-    "trend_bias": "neutral",
-    "trade_plan": "Target the near\u2011term resistance around $82,500 with a stop below $81,200; consider scaling out half the position if price reaches $82,500 and hold the remainder for a potential breakout to $83,200",
-    "key_levels": {
-      "support": [
-        "81,200",
-        "80,500"
-      ],
-      "resistance": [
-        "82,500",
-        "83,200"
-      ]
-    },
-    "rsi": 48.11
-  },
-  {
     "timestamp": "2026-10-19T20:35:10.142641+00:00",
     "price": 81923,
     "trend_bias": "bullish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 12.22
+  },
+  {
+    "timestamp": "2026-12-06T00:03:32.681664+00:00",
+    "price": 43083,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions or buying puts near the $41,500 support, targeting the next major support around $40,200. If price rebounds sharply above $44,500, flip to a quick long with a tight stop below $44,200.",
+    "key_levels": {
+      "support": [
+        "$41,500",
+        "$40,200"
+      ],
+      "resistance": [
+        "$44,500",
+        "$46,000"
+      ]
+    },
+    "rsi": 11.5
   }
 ]

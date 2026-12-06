@@ -1,26 +1,26 @@
 {
   "symbol": "BTC",
   "name": "Bitcoin",
-  "price": 44571,
-  "change_24h": -11.13,
-  "market_cap": 895959758752.3748,
-  "rsi": 12.22,
+  "price": 43083,
+  "change_24h": -4.84,
+  "market_cap": 866828786593.9927,
+  "rsi": 11.5,
   "analysis": {
-    "elliott_wave": "BTC appears to be in a corrective wave (likely Wave 2 of a larger impulse) as price has retraced sharply from recent highs, consistent with an early-stage correction.",
-    "momentum": "Momentum is weak; price is down 11.13% and RSI is deep in oversold territory at 12.22, indicating potential short-term rebound but still bearish pressure.",
+    "elliott_wave": "BTC appears to be in a corrective wave, likely a Wave 2 of an impulse or a Zigzag (A\u2011B\u2011C) pattern, given the deep oversold RSI and price retracing from recent highs.",
+    "momentum": "Price is falling sharply with a 4.84% 24h drop and RSI at 11.5, indicating extremely weak momentum and oversold conditions.",
     "key_levels": {
       "support": [
-        "$42,500",
-        "$41,200"
+        "$41,500",
+        "$40,200"
       ],
       "resistance": [
-        "$45,800",
-        "$47,500"
+        "$44,500",
+        "$46,000"
       ]
     },
     "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the $45,800 resistance with tight stops above $46,200, targeting the $42,500 support. If price shows a clear bounce off $42,500, flip to a small long targeting $45,800.",
-    "risk_note": "Watch for a sudden bullish catalyst (e.g., regulatory news) that could trigger a rapid reversal and invalidate the bearish bias."
+    "trade_plan": "Consider short positions or buying puts near the $41,500 support, targeting the next major support around $40,200. If price rebounds sharply above $44,500, flip to a quick long with a tight stop below $44,200.",
+    "risk_note": "Watch for a sudden bullish catalyst or macro news that could trigger a rapid RSI bounce and invalidate the bearish bias."
   },
-  "updated_at": "2026-12-05T17:58:33.891967+00:00"
+  "updated_at": "2026-12-06T00:03:32.681664+00:00"
 }

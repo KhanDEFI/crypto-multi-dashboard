@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-19T14:40:27.444943+00:00",
-    "price": 2392.45,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term long position near the 2,350 support with a target around 2,420, using a tight stop just below 2,300. If price breaks below 2,300, shift to a defensive short or exit the trade.",
-    "key_levels": {
-      "support": [
-        "2,350.00",
-        "2,300.00"
-      ],
-      "resistance": [
-        "2,420.00",
-        "2,460.00"
-      ]
-    },
-    "rsi": 36.76
-  },
-  {
     "timestamp": "2026-10-19T20:35:10.142641+00:00",
     "price": 2398.25,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 16.32
+  },
+  {
+    "timestamp": "2026-12-06T00:03:32.681664+00:00",
+    "price": 1329.27,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $1,300 level with tight stops above $1,340, targeting the $1,250 support zone. If price rebounds sharply above $1,340, flip to a short\u2011term long targeting $1,380.",
+    "key_levels": {
+      "support": [
+        "$1,250.00",
+        "$1,210.00"
+      ],
+      "resistance": [
+        "$1,380.00",
+        "$1,420.00"
+      ]
+    },
+    "rsi": 15.59
   }
 ]

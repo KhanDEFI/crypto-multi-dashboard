@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-20T00:19:37.376252+00:00",
-    "price": 0.99094,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term scalp or range trade: buy near the lower support around $0.90-$0.95 and target the mid\u2011range resistance near $1.02, or sell near the upper resistance if price approaches $1.05. Keep positions tight with stop\u2011losses just beyond the opposite side of the range.",
-    "key_levels": {
-      "support": [
-        "0.95",
-        "0.90"
-      ],
-      "resistance": [
-        "1.02",
-        "1.05"
-      ]
-    },
-    "rsi": 45.12
-  },
-  {
     "timestamp": "2026-10-20T06:00:07.908788+00:00",
     "price": 0.990851,
     "trend_bias": "bearish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 27.12
+  },
+  {
+    "timestamp": "2026-12-06T17:08:12.679714+00:00",
+    "price": 0.594899,
+    "trend_bias": "bullish",
+    "trade_plan": "Enter a long position near the 0.55 support with a target around the first resistance at 0.62. Set a stop loss just below the 0.51 support. Consider scaling out at 0.68 if momentum holds.",
+    "key_levels": {
+      "support": [
+        "0.55",
+        "0.51"
+      ],
+      "resistance": [
+        "0.62",
+        "0.68"
+      ]
+    },
+    "rsi": 33.49
   }
 ]

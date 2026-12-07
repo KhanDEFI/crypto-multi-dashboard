@@ -1,13 +1,13 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3781,
-  "change_24h": -0.39,
+  "price": 3779.09,
+  "change_24h": -0.44,
   "market_cap": 0,
-  "rsi": 49.15,
+  "rsi": 49.02,
   "analysis": {
-    "elliott_wave": "Gold is in a corrective phase, likely a short\u2011term ABC correction within a larger uptrend, but Elliott analysis is secondary here.",
-    "momentum": "Price is modestly down with a -0.39% 24h move and RSI at 49, indicating near\u2011neutral momentum but slight bearish pressure.",
+    "elliott_wave": "Gold is in a corrective phase, likely a wave B of a larger ABC correction, with price testing the upper half of the prior impulse.",
+    "momentum": "Price slipped 0.44% with RSI at 49, indicating near\u2011neutral momentum but slight downside bias as sellers gain ground.",
     "key_levels": {
       "support": [
         "$3,720.42",
@@ -18,10 +18,10 @@
         "$3,945.75"
       ]
     },
-    "trend_bias": "neutral",
-    "trade_plan": "Given the SELL signal and near\u2011neutral RSI, consider a short position targeting the nearest support at $3,720.42 with a stop above the current price around $3,790. Expect limited upside if real yields rise or DXY strengthens. Hold for 24\u201148\u202fhours and reassess on price action around the pivot levels.",
-    "risk_note": "A sudden drop in real yields or heightened safe\u2011haven demand could reverse the bias and push gold back above $3,800, invalidating the short bias.",
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $3,770 level with targets at the $3,720 and $3,645 supports. If price rebounds above $3,800, flip to a tight long with a target near $3,870.",
+    "risk_note": "Watch for a sudden rise in real yields or a DXY pullback that could quickly lift gold above $3,800.",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-12-07T08:08:59.964069+00:00"
+  "updated_at": "2026-12-07T21:53:19.315625+00:00"
 }

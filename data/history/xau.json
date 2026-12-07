@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-20T11:35:45.978395+00:00",
-    "price": 4124.19,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions or protective puts if price breaks below the nearest support at $4,085.83, targeting the next support at $4,007.72. If price rebounds above $4,151.53, look for a quick scalp back to $4,124.19 or hold for a potential retest of higher resistance.",
-    "key_levels": {
-      "support": [
-        "$4,085.83",
-        "$4,007.72"
-      ],
-      "resistance": [
-        "$4,151.53",
-        "$4,229.64"
-      ]
-    },
-    "rsi": 41.77
-  },
-  {
     "timestamp": "2026-10-20T17:09:46.332891+00:00",
     "price": 4118.66,
     "trend_bias": "bearish",
@@ -2829,5 +2812,22 @@
       ]
     },
     "rsi": 50.51
+  },
+  {
+    "timestamp": "2026-12-07T08:08:59.964069+00:00",
+    "price": 3781,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the SELL signal and near\u2011neutral RSI, consider a short position targeting the nearest support at $3,720.42 with a stop above the current price around $3,790. Expect limited upside if real yields rise or DXY strengthens. Hold for 24\u201148\u202fhours and reassess on price action around the pivot levels.",
+    "key_levels": {
+      "support": [
+        "$3,720.42",
+        "$3,644.97"
+      ],
+      "resistance": [
+        "$3,870.30",
+        "$3,945.75"
+      ]
+    },
+    "rsi": 49.15
   }
 ]

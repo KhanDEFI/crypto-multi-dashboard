@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-20T11:35:45.978395+00:00",
-    "price": 0.989319,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term scalp around the $0.99 level, targeting the nearest support at $0.95 with a tight stop above $1.00. If price breaks above $1.00 convincingly, flip to a small long position aiming for $1.05.",
-    "key_levels": {
-      "support": [
-        "0.95",
-        "0.90"
-      ],
-      "resistance": [
-        "1.00",
-        "1.05"
-      ]
-    },
-    "rsi": 44.97
-  },
-  {
     "timestamp": "2026-10-20T17:09:46.332891+00:00",
     "price": 1.02,
     "trend_bias": "bullish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 31.44
+  },
+  {
+    "timestamp": "2026-12-07T08:08:59.964069+00:00",
+    "price": 0.597511,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a small long position near the 0.55 support with a target around 0.65, using a tight stop just below 0.50. If price breaks below 0.50, shift to a short bias targeting 0.45.",
+    "key_levels": {
+      "support": [
+        "0.55",
+        "0.50"
+      ],
+      "resistance": [
+        "0.65",
+        "0.70"
+      ]
+    },
+    "rsi": 34.21
   }
 ]

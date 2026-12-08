@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-20T23:52:21.603593+00:00",
-    "price": 4115.39,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the 4151.53 resistance with a target at the 4085.83 support. If price breaks below 4085.83, look for a deeper sell-off toward 4007.72. Keep stops just above the nearest resistance level.",
-    "key_levels": {
-      "support": [
-        "$4,085.83",
-        "$4,007.72"
-      ],
-      "resistance": [
-        "$4,151.53",
-        "$4,229.64"
-      ]
-    },
-    "rsi": 41.03
-  },
-  {
     "timestamp": "2026-10-21T04:46:04.965140+00:00",
     "price": 4116.35,
     "trend_bias": "bearish",
@@ -2829,5 +2812,22 @@
       ]
     },
     "rsi": 49.02
+  },
+  {
+    "timestamp": "2026-12-08T20:25:54.823523+00:00",
+    "price": 3763.11,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $3,720 support with a target around $3,644. If price rebounds above $3,770, shift to a quick scalp long with a tight stop at $3,770 and target $3,870. Monitor DXY and real yields for confirmation.",
+    "key_levels": {
+      "support": [
+        "$3,720.42",
+        "$3,644.97"
+      ],
+      "resistance": [
+        "$3,870.30",
+        "$3,945.75"
+      ]
+    },
+    "rsi": 47.92
   }
 ]

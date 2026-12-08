@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-20T20:34:50.555677+00:00",
-    "price": 4122.48,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the $4,120 level with targets at the nearest support $4,085.8 and $4,007.7. If price rebounds above $4,150, shift to a neutral stance and watch for a potential long entry on a break of that resistance.",
-    "key_levels": {
-      "support": [
-        "$4,085.83",
-        "$4,007.72"
-      ],
-      "resistance": [
-        "$4,151.53",
-        "$4,229.64"
-      ]
-    },
-    "rsi": 41.64
-  },
-  {
     "timestamp": "2026-10-20T23:52:21.603593+00:00",
     "price": 4115.39,
     "trend_bias": "bearish",
@@ -2818,6 +2801,23 @@
     "price": 3779.09,
     "trend_bias": "bearish",
     "trade_plan": "Consider short positions near the $3,770 level with targets at the $3,720 and $3,645 supports. If price rebounds above $3,800, flip to a tight long with a target near $3,870.",
+    "key_levels": {
+      "support": [
+        "$3,720.42",
+        "$3,644.97"
+      ],
+      "resistance": [
+        "$3,870.30",
+        "$3,945.75"
+      ]
+    },
+    "rsi": 49.02
+  },
+  {
+    "timestamp": "2026-12-08T07:42:16.685220+00:00",
+    "price": 3779.22,
+    "trend_bias": "neutral",
+    "trade_plan": "Maintain a short position if price breaks below the $3,720 support, targeting $3,644. If price holds above $3,720, consider a small long entry near $3,770 with a target at $3,870. Keep stops tight around the nearest support/resistance level.",
     "key_levels": {
       "support": [
         "$3,720.42",

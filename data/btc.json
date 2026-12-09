@@ -1,13 +1,13 @@
 {
   "symbol": "BTC",
   "name": "Bitcoin",
-  "price": 47677,
-  "change_24h": 0.09,
-  "market_cap": 959415937675.8472,
-  "rsi": 26.44,
+  "price": 47603,
+  "change_24h": 0.54,
+  "market_cap": 937740969427.1088,
+  "rsi": 26.52,
   "analysis": {
-    "elliott_wave": "Potentially in a Wave 3 of an impulse, extending the prior bullish move after a brief corrective dip",
-    "momentum": "Price is flat with a tiny 0.09% rise, but RSI at 26.44 signals strong oversold momentum, suggesting upward pressure may resume",
+    "elliott_wave": "The price appears to be in a corrective wave 2 of an impulse, as the market is retracing from recent highs while RSI remains oversold, suggesting a potential wave 3 setup soon.",
+    "momentum": "Price is modestly higher (+0.54%) but RSI at 26.5 indicates weak bullish momentum and possible continuation of downside pressure.",
     "key_levels": {
       "support": [
         "$46,800",
@@ -18,9 +18,9 @@
         "$49,000"
       ]
     },
-    "trend_bias": "bullish",
-    "trade_plan": "Enter long near the $46,800 support with a target around $48,200. If price breaks above $48,200, consider scaling in toward $49,000. Use a stop loss just below $45,500 to protect against a deeper correction.",
-    "risk_note": "Watch for a sudden reversal if volume spikes on a break below $45,500, which could invalidate the bullish bias"
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $46,800 support with tight stops above $48,200, targeting the $45,500 level. If price rebounds above $48,200, flip to a cautious long with a target near $49,000.",
+    "risk_note": "Watch for a rapid RSI recovery above 30, which could signal a shift to bullish momentum and invalidate the short bias."
   },
-  "updated_at": "2026-12-08T20:25:54.823523+00:00"
+  "updated_at": "2026-12-09T05:44:19.348423+00:00"
 }

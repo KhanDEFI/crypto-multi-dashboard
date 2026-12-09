@@ -1,26 +1,26 @@
 {
   "symbol": "BTC",
   "name": "Bitcoin",
-  "price": 47603,
-  "change_24h": 0.54,
-  "market_cap": 937740969427.1088,
-  "rsi": 26.52,
+  "price": 49982,
+  "change_24h": 5.26,
+  "market_cap": 1005894694599.1075,
+  "rsi": 33.49,
   "analysis": {
-    "elliott_wave": "The price appears to be in a corrective wave 2 of an impulse, as the market is retracing from recent highs while RSI remains oversold, suggesting a potential wave 3 setup soon.",
-    "momentum": "Price is modestly higher (+0.54%) but RSI at 26.5 indicates weak bullish momentum and possible continuation of downside pressure.",
+    "elliott_wave": "BTC appears to be in a corrective wave, likely wave 2 of an impulsive 5\u2011wave cycle, as price retraces from recent highs while still above the 50\u2011day EMA",
+    "momentum": "Price is rising 5.26% on the day but RSI at 33.5 suggests weakening momentum and potential oversold conditions",
     "key_levels": {
       "support": [
-        "$46,800",
-        "$45,500"
+        "48,500",
+        "47,800"
       ],
       "resistance": [
-        "$48,200",
-        "$49,000"
+        "50,500",
+        "51,200"
       ]
     },
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the $46,800 support with tight stops above $48,200, targeting the $45,500 level. If price rebounds above $48,200, flip to a cautious long with a target near $49,000.",
-    "risk_note": "Watch for a rapid RSI recovery above 30, which could signal a shift to bullish momentum and invalidate the short bias."
+    "trend_bias": "bullish",
+    "trade_plan": "Enter long near the 48,500 support if price holds, targeting the 50,500 resistance. Consider scaling out half the position near 50,500 and trailing stop around 48,800. If price breaks below 47,800, shift to a short bias for the next 24\u201148h.",
+    "risk_note": "Watch for a rapid RSI rebound above 40 or a break below 47,800, which could signal a deeper correction."
   },
-  "updated_at": "2026-12-09T05:44:19.348423+00:00"
+  "updated_at": "2026-12-09T20:57:13.712634+00:00"
 }

@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-21T15:14:08.928926+00:00",
-    "price": 4127.52,
-    "trend_bias": "neutral",
-    "trade_plan": "Given the flat price action and neutral RSI, consider a short-term scalp or day trade around the $4,127 level, targeting the nearest support at $4,085 if price dips, or taking profit near $4,151 if it rallies. Use tight stops around $4,140 to manage risk.",
-    "key_levels": {
-      "support": [
-        "$4,085.83",
-        "$4,007.72"
-      ],
-      "resistance": [
-        "$4,151.53",
-        "$4,229.64"
-      ]
-    },
-    "rsi": 42.15
-  },
-  {
     "timestamp": "2026-10-21T19:18:55.781738+00:00",
     "price": 4118.59,
     "trend_bias": "bearish",
@@ -2829,5 +2812,22 @@
       ]
     },
     "rsi": 53.36
+  },
+  {
+    "timestamp": "2026-12-10T09:36:15.900261+00:00",
+    "price": 3764.5,
+    "trend_bias": "bearish",
+    "trade_plan": "Given the sell signal, consider short positions near the upper resistance around $3,870 with a target at the first weekly support $3,720. Manage stops just above $3,880. If price rebounds above $3,880, flip to a short\u2011to\u2011long reversal watch.",
+    "key_levels": {
+      "support": [
+        "$3,720.42",
+        "$3,644.97"
+      ],
+      "resistance": [
+        "$3,870.30",
+        "$3,945.75"
+      ]
+    },
+    "rsi": 48.09
   }
 ]

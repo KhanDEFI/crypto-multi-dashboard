@@ -1,27 +1,27 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3764.5,
-  "change_24h": -1.79,
+  "price": 3648.59,
+  "change_24h": -0.94,
   "market_cap": 0,
-  "rsi": 48.09,
+  "rsi": 41.6,
   "analysis": {
-    "elliott_wave": "Gold is not evaluated via Elliott Wave; no clear wave pattern identified",
-    "momentum": "Price is down 1.79% with RSI at 48.09, indicating neutral momentum but slight bearish pressure",
+    "elliott_wave": "Not applicable; gold's price action is better described by classical patterns rather than Elliott Wave.",
+    "momentum": "Price is slightly down with a -0.94% 24h change and RSI at 41.6, indicating weakening momentum but still above oversold levels.",
     "key_levels": {
       "support": [
-        "$3,720.42",
-        "$3,644.97"
+        "$3,644.97",
+        "$3,495.09"
       ],
       "resistance": [
-        "$3,870.30",
-        "$3,945.75"
+        "$3,720.42",
+        "$3,870.30"
       ]
     },
     "trend_bias": "bearish",
-    "trade_plan": "Given the sell signal, consider short positions near the upper resistance around $3,870 with a target at the first weekly support $3,720. Manage stops just above $3,880. If price rebounds above $3,880, flip to a short\u2011to\u2011long reversal watch.",
-    "risk_note": "Watch for a rapid rise in real yields or a DXY pullback that could quickly lift gold prices",
+    "trade_plan": "Given the sell signal, aim for a short position near the current price targeting the nearest support at $3,644.97, with a stop loss just above the next resistance $3,720.42. Monitor macro cues such as DXY strength and real yield rises for confirmation.",
+    "risk_note": "A sudden drop in US real yields or heightened safe-haven demand could reverse the short bias quickly.",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-12-10T09:36:15.900261+00:00"
+  "updated_at": "2026-12-11T03:26:37.818439+00:00"
 }

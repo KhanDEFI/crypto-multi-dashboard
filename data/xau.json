@@ -1,27 +1,27 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3648.59,
-  "change_24h": -0.94,
+  "price": 3719.12,
+  "change_24h": 1.01,
   "market_cap": 0,
-  "rsi": 41.6,
+  "rsi": 45.96,
   "analysis": {
-    "elliott_wave": "Not applicable; gold's price action is better described by classical patterns rather than Elliott Wave.",
-    "momentum": "Price is slightly down with a -0.94% 24h change and RSI at 41.6, indicating weakening momentum but still above oversold levels.",
+    "elliott_wave": "Not applicable; gold\u2019s price action does not conform to Elliott Wave patterns in the short term",
+    "momentum": "Price is marginally above the weekly resistance at $3,720.19 with a 1.01% rise, but RSI at 45.96 signals neutral momentum and suggests limited upside momentum",
     "key_levels": {
       "support": [
-        "$3,644.97",
-        "$3,495.09"
+        "$3,644.57",
+        "$3,494.96"
       ],
       "resistance": [
-        "$3,720.42",
-        "$3,870.30"
+        "$3,720.19",
+        "$3,869.80"
       ]
     },
-    "trend_bias": "bearish",
-    "trade_plan": "Given the sell signal, aim for a short position near the current price targeting the nearest support at $3,644.97, with a stop loss just above the next resistance $3,720.42. Monitor macro cues such as DXY strength and real yield rises for confirmation.",
-    "risk_note": "A sudden drop in US real yields or heightened safe-haven demand could reverse the short bias quickly.",
+    "trend_bias": "neutral",
+    "trade_plan": "Given the neutral RSI and the TradingView SELL signal, consider a short position near the current price with a target at the first weekly support $3,744.57 and a stop loss above the second resistance $3,869.80. If price breaks decisively above $3,720.19, flip to a short\u2011stop\u2011loss trade targeting $3,869.80.",
+    "risk_note": "Watch for a sudden rise in real yields or a stronger DXY that could quickly push gold lower, invalidating short bias",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-12-11T03:26:37.818439+00:00"
+  "updated_at": "2026-12-11T20:51:53.952540+00:00"
 }

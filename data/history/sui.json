@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-22T10:10:36.093011+00:00",
-    "price": 0.986691,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider short-term scalps near the 0.95 support if price holds, or look for a bounce back to the 1.02 resistance for a potential long entry. Keep positions tight with stops just beyond the nearest support or resistance.",
-    "key_levels": {
-      "support": [
-        "0.95",
-        "0.90"
-      ],
-      "resistance": [
-        "1.02",
-        "1.05"
-      ]
-    },
-    "rsi": 44.77
-  },
-  {
     "timestamp": "2026-10-22T15:16:33.610523+00:00",
     "price": 0.971788,
     "trend_bias": "bearish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 34.49
+  },
+  {
+    "timestamp": "2026-12-12T15:08:40.312978+00:00",
+    "price": 0.587197,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short\u2011term long position near the 0.55 support with a target around 0.62, using a stop loss just below 0.52. If price breaks below 0.52, flip to a short stance targeting 0.48.",
+    "key_levels": {
+      "support": [
+        "0.55",
+        "0.52"
+      ],
+      "resistance": [
+        "0.62",
+        "0.66"
+      ]
+    },
+    "rsi": 35.79
   }
 ]

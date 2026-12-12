@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-22T04:44:30.222914+00:00",
-    "price": 2439.5,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term range trade: sell near the upper resistance (~$2450) with a target at the lower support (~$2400) and a stop just above $2475. If price breaks decisively above $2475, shift to a bullish breakout bias.",
-    "key_levels": {
-      "support": [
-        "2400.00",
-        "2375.00"
-      ],
-      "resistance": [
-        "2450.00",
-        "2475.00"
-      ]
-    },
-    "rsi": 42.87
-  },
-  {
     "timestamp": "2026-10-22T10:10:36.093011+00:00",
     "price": 2406.48,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 33.16
+  },
+  {
+    "timestamp": "2026-12-12T11:05:21.964558+00:00",
+    "price": 1461.98,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short\u2011term long position near the $1,440 support with a target around $1,480, using a tight stop just below $1,420. Alternatively, a cautious short could be placed near $1,480 resistance with a target at $1,440 if price fails to break higher.",
+    "key_levels": {
+      "support": [
+        "$1,440.00",
+        "$1,420.00"
+      ],
+      "resistance": [
+        "$1,480.00",
+        "$1,500.00"
+      ]
+    },
+    "rsi": 35.13
   }
 ]

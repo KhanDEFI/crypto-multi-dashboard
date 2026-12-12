@@ -1,27 +1,27 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3719.12,
-  "change_24h": 1.01,
+  "price": 3730.38,
+  "change_24h": 1.31,
   "market_cap": 0,
-  "rsi": 45.96,
+  "rsi": 46.7,
   "analysis": {
-    "elliott_wave": "Not applicable; gold\u2019s price action does not conform to Elliott Wave patterns in the short term",
-    "momentum": "Price is marginally above the weekly resistance at $3,720.19 with a 1.01% rise, but RSI at 45.96 signals neutral momentum and suggests limited upside momentum",
+    "elliott_wave": "Not applicable for gold; no clear Elliott wave pattern identified",
+    "momentum": "Price is modestly higher (+1.31%) but RSI at 46.7 suggests weakening momentum, aligning with the SELL signal",
     "key_levels": {
       "support": [
-        "$3,644.57",
-        "$3,494.96"
+        "$3,720.19",
+        "$3,644.57"
       ],
       "resistance": [
-        "$3,720.19",
-        "$3,869.80"
+        "$3,869.80",
+        "$3,945.42"
       ]
     },
-    "trend_bias": "neutral",
-    "trade_plan": "Given the neutral RSI and the TradingView SELL signal, consider a short position near the current price with a target at the first weekly support $3,744.57 and a stop loss above the second resistance $3,869.80. If price breaks decisively above $3,720.19, flip to a short\u2011stop\u2011loss trade targeting $3,869.80.",
-    "risk_note": "Watch for a sudden rise in real yields or a stronger DXY that could quickly push gold lower, invalidating short bias",
+    "trend_bias": "bearish",
+    "trade_plan": "Consider a short position near the current price with a target around the first weekly support at $3,720.19 and a stop just above the nearest resistance at $3,869.80. Manage size for a 1:2 risk\u2011reward over the next 24\u201148 hours.",
+    "risk_note": "A sudden rise in the DXY or unexpected dovish central bank action could reverse the short bias",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-12-11T20:51:53.952540+00:00"
+  "updated_at": "2026-12-12T11:05:21.964558+00:00"
 }

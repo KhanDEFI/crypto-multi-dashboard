@@ -12,9 +12,8 @@ GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
 COINGECKO_API_KEY = os.environ.get("COINGECKO_API_KEY")
 
 CRYPTO_ASSETS = {
-    "btc": {"id": "bitcoin", "symbol": "BTC", "name": "Bitcoin"},
-    "eth": {"id": "ethereum", "symbol": "ETH", "name": "Ethereum"},
-    "sui": {"id": "sui", "symbol": "SUI", "name": "SUI"},
+    "cbbtc": {"id": "coinbase-wrapped-btc", "symbol": "cbBTC", "name": "Coinbase Wrapped BTC"},
+    "sol": {"id": "solana", "symbol": "SOL", "name": "Solana"},
 }
 
 # ── History / Accuracy Settings ──────────────────────────
@@ -49,9 +48,8 @@ X_HANDLES = [
 
 # Keywords to match video titles to dashboard assets
 ASSET_KEYWORDS = {
-    "btc": ["bitcoin", "btc"],
-    "eth": ["ethereum", "eth"],
-    "sui": ["sui"],
+    "btc": ["bitcoin", "btc", "cbbtc"],
+    "sol": ["solana", "sol"],
 }
 
 
@@ -94,122 +92,7 @@ def fetch_crypto_daily_closes(coin_id, days=120):
     return [by_day[d] for d in sorted(by_day)]
 
 
-PIVOT_KEYS = ["S3", "S2", "S1", "Middle", "R1", "R2", "R3"]
 
-
-def read_pivots(indicators):
-    """Pull the Classic pivot levels (S3 ... R3) out of a TradingView indicators dict."""
-    return {k: indicators.get(f"Pivot.M.Classic.{k}") for k in PIVOT_KEYS}
-
-
-def pick_levels(pivots, price, per_side=2):
-    """
-    Keep only levels that make sense for the current price (see F-05):
-    support strictly BELOW price, resistance strictly ABOVE price, nearest first.
-    """
-    values = [v for v in (pivots or {}).values() if isinstance(v, (int, float)) and v > 0]
-    support = sorted([v for v in values if v < price], reverse=True)[:per_side]
-    resistance = sorted([v for v in values if v > price])[:per_side]
-    return support, resistance
-
-
-def fetch_gold_tradingview():
-    from tradingview_ta import TA_Handler, Interval
-
-    combos = [
-        {"symbol": "XAUUSD", "exchange": "CAPITALCOM", "screener": "cfd"},
-        {"symbol": "XAUUSD", "exchange": "PEPPERSTONE", "screener": "cfd"},
-        {"symbol": "XAUUSD", "exchange": "FXOPEN", "screener": "cfd"},
-        {"symbol": "XAUUSD", "exchange": "OANDA", "screener": "cfd"},
-        {"symbol": "XAUUSD", "exchange": "FX_IDC", "screener": "cfd"},
-        {"symbol": "XAUUSD", "exchange": "FOREXCOM", "screener": "forex"},
-        {"symbol": "XAUUSD", "exchange": "OANDA", "screener": "forex"},
-    ]
-
-    analysis = None
-    used = None
-    for combo in combos:
-        try:
-            print(f"    Trying {combo['exchange']}:{combo['symbol']} ({combo['screener']})...")
-            handler = TA_Handler(
-                symbol=combo["symbol"],
-                screener=combo["screener"],
-                exchange=combo["exchange"],
-                interval=Interval.INTERVAL_1_DAY,
-            )
-            analysis = handler.get_analysis()
-            used = combo
-            print(f"    Success with {combo['exchange']}")
-            break
-        except Exception as e:
-            print(f"    Failed: {e}")
-            continue
-
-    if analysis is None:
-        raise Exception("All TradingView exchange combos failed for XAUUSD")
-
-    indicators = analysis.indicators
-
-    price = indicators.get("close", 0)
-    change_pct = indicators.get("change", 0)
-    rsi = indicators.get("RSI", None)
-    high = indicators.get("high", 0)
-    low = indicators.get("low", 0)
-
-    # TradingView picks the pivot period from the interval (see F-05):
-    #   1-day analysis  -> MONTHLY pivots (too wide for a 24-48h plan)
-    #   1-hour analysis -> WEEKLY pivots  (used for the dashboard levels)
-    monthly = read_pivots(indicators)
-    weekly = {}
-    try:
-        weekly_handler = TA_Handler(
-            symbol=used["symbol"],
-            screener=used["screener"],
-            exchange=used["exchange"],
-            interval=Interval.INTERVAL_1_HOUR,
-        )
-        weekly = read_pivots(weekly_handler.get_analysis().indicators)
-    except Exception as e:
-        print(f"    ⚠ Weekly pivots unavailable: {e}")
-
-    def show(p):
-        return " ".join(f"{k}={v:,.2f}" for k, v in p.items() if isinstance(v, (int, float))) or "none"
-    print(f"    Monthly pivots: {show(monthly)}")
-    print(f"    Weekly pivots:  {show(weekly)}")
-    has_weekly = any(isinstance(v, (int, float)) for v in weekly.values())
-    if has_weekly and weekly == monthly:
-        print("    ⚠ Weekly pivots are identical to monthly - TradingView interval mapping may have changed")
-
-    w_support, w_resistance = pick_levels(weekly, price)
-    m_support, m_resistance = pick_levels(monthly, price)
-    support = w_support or m_support          # fall back side-by-side, never wrong-side
-    resistance = w_resistance or m_resistance
-
-    sources = set()
-    if support:
-        sources.add("weekly" if w_support else "monthly")
-    if resistance:
-        sources.add("weekly" if w_resistance else "monthly")
-    levels_source = " + ".join(sorted(sources, reverse=True)) + " pivots" if sources else "none"
-    print(f"    Levels used ({levels_source}): support {support} | resistance {resistance}")
-
-    summary = analysis.summary
-    recommendation = summary.get("RECOMMENDATION", "NEUTRAL")
-
-    if rsi is not None:
-        rsi = round(rsi, 2)
-
-    return {
-        "price": price,
-        "change_pct": round(change_pct, 2) if change_pct else 0,
-        "rsi": rsi,
-        "high": high,
-        "low": low,
-        "support": support,
-        "resistance": resistance,
-        "levels_source": levels_source,
-        "tv_recommendation": recommendation,
-    }
 def calculate_rsi(closes, period=14):
     """
     Standard Wilder RSI, the same method TradingView uses (see F-08):
@@ -460,7 +343,7 @@ def run_accuracy_evaluation(all_current_data):
 
     accuracy = {}
 
-    for asset_key in list(CRYPTO_ASSETS.keys()) + ["xau"]:
+    for asset_key in CRYPTO_ASSETS:
         history_file = os.path.join(HISTORY_DIR, f"{asset_key}.json")
         if not os.path.exists(history_file):
             print(f"  No history for {asset_key} yet — skipping accuracy")
@@ -1098,56 +981,7 @@ def main():
             print(f"  ✗ {asset['symbol']} skipped: {e}")
             failed[key] = str(e)
 
-    # ── Gold gets its own safety net ──
-    print("Processing XAU (Gold) via TradingView...")
-    try:
-        gold = fetch_gold_tradingview()
-        gold_price = gold["price"]
-        gold_change = gold["change_pct"]
-        gold_rsi = gold["rsi"]
-
-        extra = f"- TradingView Signal: {gold['tv_recommendation']}"
-        if gold["support"]:
-            extra += f"\n- Support ({gold['levels_source']}): " + ", ".join([f"${s:,.2f}" for s in gold["support"]])
-        if gold["resistance"]:
-            extra += f"\n- Resistance ({gold['levels_source']}): " + ", ".join([f"${r:,.2f}" for r in gold["resistance"]])
-
-        analysis, ai_ok = safe_ai_analysis(
-            "XAU", gold_price, gold_change, 0, gold_rsi,
-            asset_type="commodity", extra_context=extra
-        )
-
-        if gold["support"] or gold["resistance"]:
-            analysis["key_levels"] = {
-                "support": [f"${s:,.2f}" for s in gold["support"]],
-                "resistance": [f"${r:,.2f}" for r in gold["resistance"]],
-            }
-            analysis["levels_source"] = gold["levels_source"]
-
-        output = {
-            "symbol": "XAU",
-            "name": "Gold",
-            "price": gold_price,
-            "change_24h": gold_change,
-            "market_cap": 0,
-            "rsi": gold_rsi,
-            "analysis": analysis,
-            "updated_at": now,
-        }
-        with open("data/xau.json", "w") as f:
-            json.dump(output, f, indent=2)
-        print(f"  XAU done - ${gold_price:,.2f} | RSI: {gold_rsi} | TV: {gold['tv_recommendation']}"
-              + ("" if ai_ok else " (no AI plan)"))
-
-        if ai_ok:
-            save_history_snapshot("xau", output)
-        else:
-            ai_failed.append("xau")
-        all_current["xau"] = output
-        succeeded.append("xau")
-    except Exception as e:
-        print(f"  ✗ XAU skipped: {e}")
-        failed["xau"] = str(e)
+ 
 
     # ── Accuracy, YouTube: each on its own safety net ──
     print("\nEvaluating prediction accuracy...")

@@ -174,12 +174,8 @@
 
     .tab:hover { color: #aaa; border-color: #3a3a3a; }
 
-    .tab.active { color: #00ff88; border-color: #00ff88; background: #0a0a0a; }
-    .tab.btc.active { color: #f7931a; border-color: #f7931a; }
-    .tab.eth.active { color: #627eea; border-color: #627eea; }
-    .tab.sui.active { color: #4da2ff; border-color: #4da2ff; }
-    .tab.xau.active { color: #ffd700; border-color: #ffd700; }
-    .tab.accuracy-tab.active { color: #ff6bef; border-color: #ff6bef; }
+    .tab.cbbtc.active { color: #f7931a; border-color: #f7931a; }
+    .tab.sol.active { color: #9945ff; border-color: #9945ff; }
 
     /* ── Panels ───────────────────────────────────── */
     .panel {
@@ -201,10 +197,8 @@
     }
 
     .asset-symbol { font-size: 22px; font-weight: bold; }
-    .btc .asset-symbol { color: #f7931a; }
-    .eth .asset-symbol { color: #627eea; }
-    .sui .asset-symbol { color: #4da2ff; }
-    .xau .asset-symbol { color: #ffd700; }
+    .cbbtc .asset-symbol { color: #f7931a; }
+    .sol .asset-symbol { color: #9945ff; }
 
     .price-usd { font-size: 28px; color: #ffffff; }
     .change-positive { color: #00ff88; }
@@ -341,10 +335,8 @@
       font-weight: bold;
       margin-bottom: 4px;
     }
-    .acc-stat-pct.good { color: #00ff88; }
-    .acc-stat-pct.mid  { color: #f5a623; }
-    .acc-stat-pct.bad  { color: #ff4444; }
-    .acc-stat-pct.none { color: #333; }
+    .acc-stat-card.cbbtc::before { background: #f7931a; }
+    .acc-stat-card.sol::before { background: #9945ff; }
 
     .acc-stat-detail {
       font-size: 10px;
@@ -374,10 +366,8 @@
       font-weight: bold;
       width: 40px;
     }
-    .acc-asset-header .symbol.btc { color: #f7931a; }
-    .acc-asset-header .symbol.eth { color: #627eea; }
-    .acc-asset-header .symbol.sui { color: #4da2ff; }
-    .acc-asset-header .symbol.xau { color: #ffd700; }
+    .acc-asset-header .symbol.cbbtc { color: #f7931a; }
+    .acc-asset-header .symbol.sol { color: #9945ff; }
 
     .acc-asset-header .mini-stats {
       font-size: 11px;
@@ -509,19 +499,14 @@
   </div>
 
   <!-- ════════════ TABS ════════════ -->
-  <div class="tabs">
-    <button class="tab btc active" onclick="switchTab('btc')">BTC</button>
-    <button class="tab eth" onclick="switchTab('eth')">ETH</button>
-    <button class="tab sui" onclick="switchTab('sui')">SUI</button>
-    <button class="tab xau" onclick="switchTab('xau')">XAU</button>
+    <button class="tab cbbtc active" onclick="switchTab('cbbtc')">cbBTC</button>
+    <button class="tab sol" onclick="switchTab('sol')">SOL</button>
     <button class="tab accuracy-tab" onclick="switchTab('accuracy')">◎ ACCURACY</button>
   </div>
 
   <!-- ════════════ ASSET PANELS ════════════ -->
-  <div id="panel-btc" class="panel btc active"><div class="loading">LOADING BTC DATA...</div></div>
-  <div id="panel-eth" class="panel eth"><div class="loading">LOADING ETH DATA...</div></div>
-  <div id="panel-sui" class="panel sui"><div class="loading">LOADING SUI DATA...</div></div>
-  <div id="panel-xau" class="panel xau"><div class="loading">LOADING XAU DATA...</div></div>
+  <div id="panel-cbbtc" class="panel cbbtc active"><div class="loading">LOADING cbBTC DATA...</div></div>
+  <div id="panel-sol" class="panel sol"><div class="loading">LOADING SOL DATA...</div></div>
 
   <!-- ════════════ ACCURACY PANEL ════════════ -->
   <div id="panel-accuracy" class="panel">
@@ -539,25 +524,20 @@
   }
 
   /* ── Dashboard logic ─────────────────────────── */
-  const ASSETS = ['btc', 'eth', 'sui', 'xau'];
+  const ASSETS = ['cbbtc', 'sol'];
   const cache = {};
   const chartLoaded = {};
   let accuracyLoaded = false;
 
   const TV_SYMBOLS = {
-    btc: 'BINANCE:BTCUSDT',
-    eth: 'BINANCE:ETHUSDT',
-    sui: 'BINANCE:SUIUSDT',
-    xau: 'OANDA:XAUUSD'
+    cbbtc: 'BINANCE:BTCUSDT',   // cbBTC tracks BTC 1:1; BTC chart has far more trading history
+    sol: 'BINANCE:SOLUSDT'
   };
 
   const ASSET_COLORS = {
-    btc: '#f7931a',
-    eth: '#627eea',
-    sui: '#4da2ff',
-    xau: '#ffd700'
+    cbbtc: '#f7931a',
+    sol: '#9945ff'
   };
-
   function switchTab(asset) {
     document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
     document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
@@ -746,8 +726,8 @@
 
   function renderAccuracy(data) {
     const panel = document.getElementById('panel-accuracy');
-    const assets = ['btc', 'eth', 'sui', 'xau'];
-    const names = { btc: 'BTC', eth: 'ETH', sui: 'SUI', xau: 'XAU' };
+    const assets = ['cbbtc', 'sol'];
+    const names = { cbbtc: 'cbBTC', sol: 'SOL' };
 
     // ── Stat cards ──
     let statsHtml = '';
@@ -892,10 +872,8 @@
   }
 
   /* ── Initial load ────────────────────────────── */
-  loadAsset('btc');
-  setTimeout(() => loadAsset('eth'), 500);
-  setTimeout(() => loadAsset('sui'), 1000);
-  setTimeout(() => loadAsset('xau'), 1500);
+  loadAsset('cbbtc');
+  setTimeout(() => loadAsset('sol'), 500);
 </script>
 </body>
 </html>

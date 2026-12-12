@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-22T10:10:36.093011+00:00",
-    "price": 4087.81,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the upper support at $4,085.8 with a target around $4,007.7 if price breaks lower. If price rebounds above $4,150, shift to a quick scalp long with a tight stop below $4,150.",
-    "key_levels": {
-      "support": [
-        "$4,085.83",
-        "$4,007.72"
-      ],
-      "resistance": [
-        "$4,151.53",
-        "$4,229.64"
-      ]
-    },
-    "rsi": 39.26
-  },
-  {
     "timestamp": "2026-10-22T15:16:33.610523+00:00",
     "price": 4054.97,
     "trend_bias": "bearish",
@@ -2818,6 +2801,23 @@
     "price": 3730.38,
     "trend_bias": "bearish",
     "trade_plan": "Consider a short position near the current price with a target around the first weekly support at $3,720.19 and a stop just above the nearest resistance at $3,869.80. Manage size for a 1:2 risk\u2011reward over the next 24\u201148 hours.",
+    "key_levels": {
+      "support": [
+        "$3,720.19",
+        "$3,644.57"
+      ],
+      "resistance": [
+        "$3,869.80",
+        "$3,945.42"
+      ]
+    },
+    "rsi": 46.7
+  },
+  {
+    "timestamp": "2026-12-12T15:08:40.312978+00:00",
+    "price": 3730.38,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the neutral momentum and TradingView SELL signal, consider short positions near the upper support at $3,720 with a target around $3,644, while keeping stops above $3,770. Alternatively, stay flat and watch for a breakout above $3,870 for a bullish swing.",
     "key_levels": {
       "support": [
         "$3,720.19",

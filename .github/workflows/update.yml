@@ -5,9 +5,9 @@ on:
     - cron: '17 * * * *'
   workflow_dispatch:
 
-# Only one update runs at a time; a new one waits for the previous to finish (F-16)
+# One run at a time per branch; a new one waits for the previous to finish (F-16)
 concurrency:
-  group: update-dashboard
+  group: update-dashboard-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:
@@ -33,7 +33,20 @@ jobs:
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
         run: python update_dashboard.py
 
+      # Only main saves data. Runs on dev / feature branches are test runs (Step 0).
+      - name: Test run summary (no commit)
+        if: github.ref != 'refs/heads/main'
+        run: |
+          echo "Test run on '${GITHUB_REF_NAME}': data is NOT committed."
+          {
+            echo "### Test run on ${GITHUB_REF_NAME} (nothing committed)"
+            echo '```'
+            git status --short data/ || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Commit and push data
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

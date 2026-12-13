@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-22T19:14:56.139450+00:00",
-    "price": 4027.86,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider a short position near the current price around $4028, targeting the first weekly support at $4007.72. Place a stop loss just above the nearest resistance at $4085.83. Monitor for any reversal candlestick patterns before entry.",
-    "key_levels": {
-      "support": [
-        "$4,007.72",
-        "$3,863.91"
-      ],
-      "resistance": [
-        "$4,085.83",
-        "$4,151.53"
-      ]
-    },
-    "rsi": 35.24
-  },
-  {
     "timestamp": "2026-10-22T22:22:02.910355+00:00",
     "price": 4029.15,
     "trend_bias": "bearish",
@@ -2818,6 +2801,23 @@
     "price": 3730.38,
     "trend_bias": "neutral",
     "trade_plan": "Given the TradingView SELL signal and neutral momentum, consider a short position near the current price with a target around the first support level $3,720.19 and a stop loss just above the nearest resistance $3,869.80. Monitor price action for any break of the support zone before committing.",
+    "key_levels": {
+      "support": [
+        "$3,720.19",
+        "$3,644.57"
+      ],
+      "resistance": [
+        "$3,869.80",
+        "$3,945.42"
+      ]
+    },
+    "rsi": 46.7
+  },
+  {
+    "timestamp": "2026-12-13T17:40:54.038887+00:00",
+    "price": 3730.38,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the TradingView SELL signal and neutral RSI, consider a short position near the current price with a target at the first weekly support $3,720.19 and a stop loss above the nearest resistance $3,869.80. Monitor macro cues such as DXY strength and real yield movements for confirmation.",
     "key_levels": {
       "support": [
         "$3,720.19",

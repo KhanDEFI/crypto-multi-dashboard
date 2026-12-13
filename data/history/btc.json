@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-22T19:14:56.139450+00:00",
-    "price": 81266,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the $78,500 support with a target around $76,000, or a tight scalp if price rebounds to $84,000 resistance. Use stop\u2011loss just above $79,500 to protect against a sudden reversal.",
-    "key_levels": {
-      "support": [
-        "$78,500",
-        "$76,000"
-      ],
-      "resistance": [
-        "$84,000",
-        "$86,500"
-      ]
-    },
-    "rsi": 45.82
-  },
-  {
     "timestamp": "2026-10-22T22:22:02.910355+00:00",
     "price": 81299,
     "trend_bias": "bearish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 33.05
+  },
+  {
+    "timestamp": "2026-12-13T17:40:54.038887+00:00",
+    "price": 47868,
+    "trend_bias": "neutral",
+    "trade_plan": "Target the nearest support around $47,500 if price dips, with a short\u2011term sell limit near $48,200. If price breaks above $48,200, consider a breakout long with a stop at $47,800.",
+    "key_levels": {
+      "support": [
+        "47,500.00",
+        "47,000.00"
+      ],
+      "resistance": [
+        "48,200.00",
+        "48,800.00"
+      ]
+    },
+    "rsi": 32.97
   }
 ]

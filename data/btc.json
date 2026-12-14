@@ -1,26 +1,26 @@
 {
   "symbol": "BTC",
   "name": "Bitcoin",
-  "price": 47868,
-  "change_24h": -0.03,
-  "market_cap": 963126350471.18,
-  "rsi": 32.97,
+  "price": 47286,
+  "change_24h": -2.71,
+  "market_cap": 951603570781.1534,
+  "rsi": 31.72,
   "analysis": {
-    "elliott_wave": "BTC appears to be in a corrective wave 2 of a larger impulse, showing a shallow retracement after a recent minor rally.",
-    "momentum": "Price is flat with a -0.03% change and RSI at 32.97, indicating weak momentum and potential oversold conditions.",
+    "elliott_wave": "BTC appears to be in a corrective wave 2 of a larger impulse, showing a shallow retracement after the prior bullish wave 1.",
+    "momentum": "Price is slipping with a -2.71% 24h change and RSI at 31.72, indicating weakening momentum and approaching oversold territory.",
     "key_levels": {
       "support": [
-        "47,500.00",
-        "47,000.00"
+        "46,800",
+        "46,200"
       ],
       "resistance": [
-        "48,200.00",
-        "48,800.00"
+        "47,800",
+        "48,500"
       ]
     },
-    "trend_bias": "neutral",
-    "trade_plan": "Target the nearest support around $47,500 if price dips, with a short\u2011term sell limit near $48,200. If price breaks above $48,200, consider a breakout long with a stop at $47,800.",
-    "risk_note": "Watch for sudden macro news or regulatory events that could trigger rapid volatility."
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions or protective puts near the 46,800 support, targeting the next lower support around 46,200. If price rebounds sharply above 47,800, shift to a quick long with a tight stop below 47,500.",
+    "risk_note": "Watch for a sudden bullish catalyst (e.g., regulatory news or macro data) that could trigger a rapid reversal and invalidate the bearish bias."
   },
-  "updated_at": "2026-12-13T17:40:54.038887+00:00"
+  "updated_at": "2026-12-14T07:52:48.575480+00:00"
 }

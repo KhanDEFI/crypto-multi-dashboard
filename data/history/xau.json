@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-22T22:22:02.910355+00:00",
-    "price": 4029.15,
-    "trend_bias": "bearish",
-    "trade_plan": "Given the STRONG_SELL signal and weak momentum, consider short positions near the current price with targets at the first support level of $4,007.72. If price rebounds above $4,050, exit short and look for a possible long entry toward the next support at $3,863.91.",
-    "key_levels": {
-      "support": [
-        "$4,007.72",
-        "$3,863.91"
-      ],
-      "resistance": [
-        "$4,085.83",
-        "$4,151.53"
-      ]
-    },
-    "rsi": 35.6
-  },
-  {
     "timestamp": "2026-10-23T01:31:08.388010+00:00",
     "price": 4015.92,
     "trend_bias": "bearish",
@@ -2829,5 +2812,22 @@
       ]
     },
     "rsi": 46.7
+  },
+  {
+    "timestamp": "2026-12-14T07:52:48.575480+00:00",
+    "price": 3703.56,
+    "trend_bias": "bearish",
+    "trade_plan": "Enter a short position near the current price around $3,703 with a target at the first weekly support $3,700. Consider scaling out at $3,629 if price rebounds. Place a stop\u2011loss just above the nearest resistance $3,741 to protect against a sudden rally.",
+    "key_levels": {
+      "support": [
+        "$3,629.66",
+        "$3,528.95"
+      ],
+      "resistance": [
+        "$3,741.84",
+        "$3,842.55"
+      ]
+    },
+    "rsi": 45.12
   }
 ]

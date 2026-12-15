@@ -1,13 +1,13 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3703.56,
-  "change_24h": -0.72,
+  "price": 3703.93,
+  "change_24h": 1.05,
   "market_cap": 0,
-  "rsi": 45.12,
+  "rsi": 45.76,
   "analysis": {
-    "elliott_wave": "Gold is currently in a corrective phase, likely a short\u2011term ABC correction within a larger uptrend.",
-    "momentum": "Price is modestly down with a -0.72% 24h change and RSI at 45, indicating weakening momentum but not yet oversold.",
+    "elliott_wave": "Gold is currently in a corrective phase, likely a wave B of a larger ABC correction, as price is retracing from recent highs.",
+    "momentum": "Price is modestly higher with a 1.05% gain, but RSI at 45.76 indicates neutral momentum, suggesting limited upside momentum.",
     "key_levels": {
       "support": [
         "$3,629.66",
@@ -18,10 +18,10 @@
         "$3,842.55"
       ]
     },
-    "trend_bias": "bearish",
-    "trade_plan": "Enter a short position near the current price around $3,703 with a target at the first weekly support $3,700. Consider scaling out at $3,629 if price rebounds. Place a stop\u2011loss just above the nearest resistance $3,741 to protect against a sudden rally.",
-    "risk_note": "Watch for a rapid rise in the DXY or unexpected hawkish comments from the Fed that could boost real yields and reverse the downside.",
+    "trend_bias": "neutral",
+    "trade_plan": "Given the neutral momentum and sell signal, consider a short position near the top of the current range with a target at the first weekly support of $3,629.66. Place a stop just above the recent high around $3,750 to manage risk.",
+    "risk_note": "Watch for a sudden rise in safe\u2011haven demand or a sharp move in the DXY that could push gold higher and invalidate the short bias.",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-12-14T07:52:48.575480+00:00"
+  "updated_at": "2026-12-15T05:06:28.622611+00:00"
 }

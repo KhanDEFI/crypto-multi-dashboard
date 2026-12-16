@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-23T07:31:55.869659+00:00",
-    "price": 2401.28,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term long position near the $2,350 support with a target around $2,450, using a tight stop below $2,300. If price breaks below $2,300, flip to a short bias targeting $2,250.",
-    "key_levels": {
-      "support": [
-        "$2,350.00",
-        "$2,300.00"
-      ],
-      "resistance": [
-        "$2,450.00",
-        "$2,500.00"
-      ]
-    },
-    "rsi": 40.39
-  },
-  {
     "timestamp": "2026-10-23T13:26:38.284963+00:00",
     "price": 2403.53,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 30.88
+  },
+  {
+    "timestamp": "2026-12-16T01:10:51.239201+00:00",
+    "price": 1384.01,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short position near the upper resistance around $1,410 with a tight stop above $1,440, targeting the nearest support at $1,350; alternatively, if price breaks below $1,350, look for a longer\u2011term short entry targeting $1,320",
+    "key_levels": {
+      "support": [
+        "1,350.00",
+        "1,320.00"
+      ],
+      "resistance": [
+        "1,410.00",
+        "1,440.00"
+      ]
+    },
+    "rsi": 31.37
   }
 ]

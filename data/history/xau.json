@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-23T07:31:55.869659+00:00",
-    "price": 4020.5,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider a short position if price breaks below the current level of $4,020.50, targeting the first weekly support at $4,007.72 with a stop above $4,085.83. If price rebounds, look for a quick scalp long near $4,007.72 aiming for $4,085.83.",
-    "key_levels": {
-      "support": [
-        "$4,007.72",
-        "$3,863.91"
-      ],
-      "resistance": [
-        "$4,085.83",
-        "$4,151.53"
-      ]
-    },
-    "rsi": 34.78
-  },
-  {
     "timestamp": "2026-10-23T13:26:38.284963+00:00",
     "price": 4027.23,
     "trend_bias": "bearish",
@@ -2829,5 +2812,22 @@
       ]
     },
     "rsi": 45.76
+  },
+  {
+    "timestamp": "2026-12-16T01:10:51.239201+00:00",
+    "price": 3696.81,
+    "trend_bias": "bearish",
+    "trade_plan": "Given the SELL signal and modest downside bias, consider short positions near the current price with a target around the first weekly support at $3,629.66. Place a stop loss above the nearest resistance at $3,741.84 to manage risk.",
+    "key_levels": {
+      "support": [
+        "$3,629.66",
+        "$3,528.95"
+      ],
+      "resistance": [
+        "$3,741.84",
+        "$3,842.55"
+      ]
+    },
+    "rsi": 45.32
   }
 ]

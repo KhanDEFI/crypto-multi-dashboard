@@ -1,26 +1,26 @@
 {
   "symbol": "ETH",
   "name": "Ethereum",
-  "price": 1384.01,
-  "change_24h": -0.32,
-  "market_cap": 169271982964.16644,
-  "rsi": 31.37,
+  "price": 1368.4,
+  "change_24h": -1.58,
+  "market_cap": 167332212967.47464,
+  "rsi": 30.15,
   "analysis": {
-    "elliott_wave": "ETH appears to be in a corrective wave 2 of a larger impulse, showing a shallow retracement after the recent rally",
-    "momentum": "Price is marginally down with a -0.32% 24h change and RSI at 31.37, indicating weakening momentum and approaching oversold conditions",
+    "elliott_wave": "Potentially in a corrective wave 2 of a larger uptrend, showing a shallow pullback after the recent rally.",
+    "momentum": "Price is slipping with a -1.58% 24h change and RSI near 30, indicating weakening momentum and approaching oversold conditions.",
     "key_levels": {
       "support": [
-        "1,350.00",
-        "1,320.00"
+        "$1,340.00",
+        "$1,315.00"
       ],
       "resistance": [
-        "1,410.00",
-        "1,440.00"
+        "$1,390.00",
+        "$1,420.00"
       ]
     },
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short position near the upper resistance around $1,410 with a tight stop above $1,440, targeting the nearest support at $1,350; alternatively, if price breaks below $1,350, look for a longer\u2011term short entry targeting $1,320",
-    "risk_note": "Watch for a sudden bullish catalyst or macro news that could push price above $1,440, invalidating the short bias"
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions or protective puts near the $1,340 support if price breaks lower, targeting the $1,315 level. If price rebounds above $1,380, shift to a quick scalp long aiming for $1,390.",
+    "risk_note": "Watch for a sudden bullish catalyst (e.g., major protocol upgrade news) that could reverse the downtrend quickly."
   },
-  "updated_at": "2026-12-16T01:10:51.239201+00:00"
+  "updated_at": "2026-12-16T12:23:41.730229+00:00"
 }

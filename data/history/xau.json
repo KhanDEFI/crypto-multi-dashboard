@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-23T13:26:38.284963+00:00",
-    "price": 4027.23,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider a short position near the current price with a target around the first weekly support at $4,007.72 and a stop loss just above the nearest resistance at $4,085.83. Monitor real yield movements and DXY strength for confirmation.",
-    "key_levels": {
-      "support": [
-        "$4,007.72",
-        "$3,863.91"
-      ],
-      "resistance": [
-        "$4,085.83",
-        "$4,151.53"
-      ]
-    },
-    "rsi": 35.38
-  },
-  {
     "timestamp": "2026-10-23T18:21:08.739976+00:00",
     "price": 3997.75,
     "trend_bias": "bearish",
@@ -2829,5 +2812,22 @@
       ]
     },
     "rsi": 45.32
+  },
+  {
+    "timestamp": "2026-12-16T12:23:41.730229+00:00",
+    "price": 3655.62,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the current price with targets at the first weekly support of $3,629.66 and a stop above the nearest resistance at $3,741.84. Monitor for any reversal candlestick patterns before entry.",
+    "key_levels": {
+      "support": [
+        "$3,629.66",
+        "$3,528.95"
+      ],
+      "resistance": [
+        "$3,741.84",
+        "$3,842.55"
+      ]
+    },
+    "rsi": 42.99
   }
 ]

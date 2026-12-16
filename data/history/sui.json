@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-23T13:26:38.284963+00:00",
-    "price": 0.996331,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term range trade: look to buy near the lower support (~0.96) with a target at the mid\u2011range resistance (~1.04), and sell near the upper resistance (~1.08) back to the mid\u2011range. Keep positions tight and monitor price action for breakout cues.",
-    "key_levels": {
-      "support": [
-        "0.96",
-        "0.92"
-      ],
-      "resistance": [
-        "1.04",
-        "1.08"
-      ]
-    },
-    "rsi": 46.36
-  },
-  {
     "timestamp": "2026-10-23T18:21:08.739976+00:00",
     "price": 0.990619,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 26.76
+  },
+  {
+    "timestamp": "2026-12-16T12:23:41.730229+00:00",
+    "price": 0.521846,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the 0.48 support with tight stops above 0.52, targeting the 0.44 level. If price rebounds sharply above 0.52 with volume, a quick long entry could be taken targeting 0.56.",
+    "key_levels": {
+      "support": [
+        "0.48",
+        "0.44"
+      ],
+      "resistance": [
+        "0.56",
+        "0.60"
+      ]
+    },
+    "rsi": 25.96
   }
 ]

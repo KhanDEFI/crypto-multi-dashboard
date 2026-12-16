@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-23T18:21:08.739976+00:00",
-    "price": 2406.84,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term scalp or tight\u2011stop long near the 2350 support if price rebounds, otherwise target the 2300 level; avoid new long entries until RSI moves above 45",
-    "key_levels": {
-      "support": [
-        "2350.00",
-        "2300.00"
-      ],
-      "resistance": [
-        "2450.00",
-        "2500.00"
-      ]
-    },
-    "rsi": 41.03
-  },
-  {
     "timestamp": "2026-10-23T22:10:30.536949+00:00",
     "price": 2397.38,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 30.15
+  },
+  {
+    "timestamp": "2026-12-16T21:43:31.100296+00:00",
+    "price": 1350.85,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $1,300 support with tight stops above $1,320, targeting the $1,260 level. If price rebounds sharply, flip to a quick long targeting $1,380.",
+    "key_levels": {
+      "support": [
+        "$1,300.00",
+        "$1,260.00"
+      ],
+      "resistance": [
+        "$1,380.00",
+        "$1,420.00"
+      ]
+    },
+    "rsi": 29.22
   }
 ]

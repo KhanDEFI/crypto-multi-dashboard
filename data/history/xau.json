@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-10-24T00:42:03.155570+00:00",
-    "price": 3998.02,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions or protective puts if price breaks below the $3,950 level, targeting the primary support at $3,863.9. If price rebounds sharply above $4,000, look for a quick scalp back to $3,950.",
-    "key_levels": {
-      "support": [
-        "$3,863.91"
-      ],
-      "resistance": [
-        "$4,007.72",
-        "$4,085.83"
-      ]
-    },
-    "rsi": 33.42
-  },
-  {
     "timestamp": "2026-10-24T05:53:07.556276+00:00",
     "price": 3998.02,
     "trend_bias": "bearish",
@@ -2831,5 +2815,22 @@
       ]
     },
     "rsi": 44.75
+  },
+  {
+    "timestamp": "2026-12-17T09:48:32.511836+00:00",
+    "price": 3681.9,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the weak bullish bias and a sell signal on TradingView, consider a short position near the current price with a target at the first weekly support $3,629.66 and a stop loss just above the nearest resistance $3,741.84. If price breaks above $3,750, flip to a long with target at $3,842.55.",
+    "key_levels": {
+      "support": [
+        "$3,629.66",
+        "$3,528.95"
+      ],
+      "resistance": [
+        "$3,741.84",
+        "$3,842.55"
+      ]
+    },
+    "rsi": 44.9
   }
 ]

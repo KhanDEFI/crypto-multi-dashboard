@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-10-24T05:53:07.556276+00:00",
-    "price": 3998.02,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the $3,998 level with a target at the $3,864 support. If price rebounds sharply, look for a quick long entry around $4,010 with a profit target near $4,086. Manage stops tightly given the volatile safe\u2011haven dynamics.",
-    "key_levels": {
-      "support": [
-        "$3,863.91"
-      ],
-      "resistance": [
-        "$4,007.72",
-        "$4,085.83"
-      ]
-    },
-    "rsi": 33.42
-  },
-  {
     "timestamp": "2026-10-24T10:59:11.767898+00:00",
     "price": 3998.02,
     "trend_bias": "bearish",
@@ -2832,5 +2816,22 @@
       ]
     },
     "rsi": 44.9
+  },
+  {
+    "timestamp": "2026-12-17T16:34:06.575430+00:00",
+    "price": 3676.43,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the neutral momentum and TradingView SELL signal, consider a short position near the current price with a target at the first weekly support $3,629.66 and a stop above the nearest resistance $3,741.84. Alternatively, wait for a clear breakout before committing.",
+    "key_levels": {
+      "support": [
+        "$3,629.66",
+        "$3,528.95"
+      ],
+      "resistance": [
+        "$3,741.84",
+        "$3,842.55"
+      ]
+    },
+    "rsi": 44.51
   }
 ]

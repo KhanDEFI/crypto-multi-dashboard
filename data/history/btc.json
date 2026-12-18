@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-24T23:14:03.990014+00:00",
-    "price": 80534,
-    "trend_bias": "neutral",
-    "trade_plan": "Hold existing positions; consider buying on a dip to the $79,800 support with a target near $81,200. If price breaks above $81,200, look for a short\u2011term upside to $82,500 before reassessing.",
-    "key_levels": {
-      "support": [
-        "$79,800",
-        "$78,500"
-      ],
-      "resistance": [
-        "$81,200",
-        "$82,500"
-      ]
-    },
-    "rsi": 43.3
-  },
-  {
     "timestamp": "2026-10-25T01:12:14.235456+00:00",
     "price": 80720,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 28.74
+  },
+  {
+    "timestamp": "2026-12-18T18:54:07.983676+00:00",
+    "price": 45725,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the 45,200 support with tight stops above 45,500, targeting the 44,800 level. If price rebounds sharply above 46,300, flip to a cautious long with a stop below 45,800.",
+    "key_levels": {
+      "support": [
+        "45,200",
+        "44,800"
+      ],
+      "resistance": [
+        "46,300",
+        "47,000"
+      ]
+    },
+    "rsi": 33.37
   }
 ]

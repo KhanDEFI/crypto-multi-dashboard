@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-10-24T20:49:05.951773+00:00",
-    "price": 3998.02,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions or protective puts if price breaks below the weekly support at $3,863.91, targeting the next resistance cluster around $4,007.72. If price rebounds above $3,998, watch for a quick scalp back to the support zone.",
-    "key_levels": {
-      "support": [
-        "$3,863.91"
-      ],
-      "resistance": [
-        "$4,007.72",
-        "$4,085.83"
-      ]
-    },
-    "rsi": 33.42
-  },
-  {
     "timestamp": "2026-10-24T23:14:03.990014+00:00",
     "price": 3998.02,
     "trend_bias": "bearish",
@@ -2836,5 +2820,22 @@
       ]
     },
     "rsi": 44.42
+  },
+  {
+    "timestamp": "2026-12-18T13:52:09.940682+00:00",
+    "price": 3639.74,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the current price targeting the first weekly support at $3,629.66, with a stop above the nearest resistance $3,741.84. If price rebounds sharply, flip to a quick long targeting $3,741.84 with a stop below $3,629.66.",
+    "key_levels": {
+      "support": [
+        "$3,629.66",
+        "$3,528.95"
+      ],
+      "resistance": [
+        "$3,741.84",
+        "$3,842.55"
+      ]
+    },
+    "rsi": 42.57
   }
 ]

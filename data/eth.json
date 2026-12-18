@@ -1,26 +1,26 @@
 {
   "symbol": "ETH",
   "name": "Ethereum",
-  "price": 1428.73,
-  "change_24h": 1.9,
-  "market_cap": 174774441627.60757,
-  "rsi": 38.22,
+  "price": 1422.16,
+  "change_24h": -1.18,
+  "market_cap": 174117129804.58328,
+  "rsi": 37.77,
   "analysis": {
-    "elliott_wave": "Ethereum appears to be in a corrective wave 2 of a larger impulse, with price testing the lower half of the prior wave 1 rally.",
-    "momentum": "Price is modestly up 1.9% while RSI at 38.22 suggests weakening momentum and potential oversold conditions.",
+    "elliott_wave": "ETH appears to be in a corrective wave (likely Wave 2 of a larger impulse) as price retreated from recent highs, with the 1.18% drop suggesting a shallow pullback.",
+    "momentum": "Momentum is weakening; the price decline combined with an RSI of 37.77 indicates bearish momentum but not yet oversold.",
     "key_levels": {
       "support": [
-        "1400.00",
-        "1380.00"
+        "1,380.00",
+        "1,350.00"
       ],
       "resistance": [
-        "1450.00",
-        "1480.00"
+        "1,460.00",
+        "1,500.00"
       ]
     },
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short-term long position near the $1400 support if price holds, targeting the $1450 resistance. Place a stop loss just below $1380 to limit downside.",
-    "risk_note": "Watch for a rapid RSI rise above 45, which could signal a shift to stronger bullish momentum and invalidate the corrective bias."
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions or tight long entries near the $1,380 support with a target around $1,350. If price rebounds to $1,460, look for a breakout long with a stop below $1,440.",
+    "risk_note": "Watch for a sudden reversal if RSI drops below 30 or if macro news triggers a rapid rally."
   },
-  "updated_at": "2026-12-18T06:34:35.556373+00:00"
+  "updated_at": "2026-12-18T13:52:09.940682+00:00"
 }

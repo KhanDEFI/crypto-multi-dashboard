@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-10-24T14:32:44.267014+00:00",
-    "price": 3998.02,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions or protective puts if price breaks below the $3,950 intraday swing low, targeting the weekly support at $3,863.91. If price rebounds above $4,000, tighten stops and look for a quick scalp toward the $4,007.72 resistance.",
-    "key_levels": {
-      "support": [
-        "$3,863.91"
-      ],
-      "resistance": [
-        "$4,007.72",
-        "$4,085.83"
-      ]
-    },
-    "rsi": 33.42
-  },
-  {
     "timestamp": "2026-10-24T18:08:59.188032+00:00",
     "price": 3998.02,
     "trend_bias": "bearish",
@@ -2834,5 +2818,22 @@
       ]
     },
     "rsi": 46.16
+  },
+  {
+    "timestamp": "2026-12-18T00:34:51.162145+00:00",
+    "price": 3690.72,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the near\u2011flat price action and SELL signal, consider a short position near the current level with a target at the first weekly support $3,629.66 and a stop just above the first resistance $3,741.84. Monitor real\u2011yield movements and DXY for confirmation.",
+    "key_levels": {
+      "support": [
+        "$3,629.66",
+        "$3,528.95"
+      ],
+      "resistance": [
+        "$3,741.84",
+        "$3,842.55"
+      ]
+    },
+    "rsi": 45.55
   }
 ]

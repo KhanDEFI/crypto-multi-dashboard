@@ -1,13 +1,13 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3690.72,
-  "change_24h": -0.09,
+  "price": 3672.24,
+  "change_24h": -0.59,
   "market_cap": 0,
-  "rsi": 45.55,
+  "rsi": 44.42,
   "analysis": {
-    "elliott_wave": "Gold is not typically analyzed with Elliott Wave; no clear wave pattern is evident at this time.",
-    "momentum": "Price is marginally down with a -0.09% 24h change and RSI at 45.55, indicating neutral to slightly bearish momentum.",
+    "elliott_wave": "Not applicable; gold is better analyzed with classical patterns rather than Elliott Wave.",
+    "momentum": "Price is slightly down with a -0.59% 24h change and RSI at 44.42, indicating weakening momentum but still near neutral territory.",
     "key_levels": {
       "support": [
         "$3,629.66",
@@ -18,10 +18,10 @@
         "$3,842.55"
       ]
     },
-    "trend_bias": "neutral",
-    "trade_plan": "Given the near\u2011flat price action and SELL signal, consider a short position near the current level with a target at the first weekly support $3,629.66 and a stop just above the first resistance $3,741.84. Monitor real\u2011yield movements and DXY for confirmation.",
-    "risk_note": "A sudden rise in safe\u2011haven demand or dovish central bank news could push gold back above $3,741.84, invalidating the short bias.",
+    "trend_bias": "bearish",
+    "trade_plan": "Given the sell signal, consider a short position targeting the nearest support at $3,629.66 with a stop above the current price near $3,680. If price rebounds, flip to a short at $3,741.84 targeting $3,629.66. Monitor for reversal candlesticks.",
+    "risk_note": "Watch for a rapid rise in the DXY or unexpected hawkish comments from the Fed that could boost real yields and accelerate gold's decline.",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-12-18T00:34:51.162145+00:00"
+  "updated_at": "2026-12-18T06:34:35.556373+00:00"
 }

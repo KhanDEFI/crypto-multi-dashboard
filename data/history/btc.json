@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-24T18:08:59.188032+00:00",
-    "price": 80199,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider short positions near the 78,500 support if price breaks lower, targeting the 77,200 level, or long entries around 81,000 resistance on a bounce, aiming for 82,500. Keep positions small and monitor volume for confirmation.",
-    "key_levels": {
-      "support": [
-        "78,500",
-        "77,200"
-      ],
-      "resistance": [
-        "81,000",
-        "82,500"
-      ]
-    },
-    "rsi": 42.23
-  },
-  {
     "timestamp": "2026-10-24T20:49:05.951773+00:00",
     "price": 80492,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 32.07
+  },
+  {
+    "timestamp": "2026-12-18T06:34:35.556373+00:00",
+    "price": 44800,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short position near the 44,300 support with a tight stop above 44,500, targeting the 43,800 level; alternatively, a long entry on a bounce above 45,200 with a target near 45,800.",
+    "key_levels": {
+      "support": [
+        "44,300.00",
+        "43,800.00"
+      ],
+      "resistance": [
+        "45,200.00",
+        "45,800.00"
+      ]
+    },
+    "rsi": 30.13
   }
 ]

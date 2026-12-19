@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-25T06:07:57.176845+00:00",
-    "price": 0.917548,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions or tight long entries near the 0.85 support with a target around 0.78, using a stop loss just above 0.95 resistance. Monitor for a reversal signal if price breaks above 0.95.",
-    "key_levels": {
-      "support": [
-        "0.85",
-        "0.78"
-      ],
-      "resistance": [
-        "0.95",
-        "1.00"
-      ]
-    },
-    "rsi": 38.28
-  },
-  {
     "timestamp": "2026-10-25T11:28:13.815693+00:00",
     "price": 0.912966,
     "trend_bias": "bearish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 44.56
+  },
+  {
+    "timestamp": "2026-12-19T02:09:39.849580+00:00",
+    "price": 0.610525,
+    "trend_bias": "bullish",
+    "trade_plan": "Enter long near the current price with a target around $0.68 and a stop below $0.55. Consider scaling out at $0.63 and $0.68 within the next 24\u201148 hours.",
+    "key_levels": {
+      "support": [
+        "0.55",
+        "0.50"
+      ],
+      "resistance": [
+        "0.68",
+        "0.73"
+      ]
+    },
+    "rsi": 48.56
   }
 ]

@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-10-25T06:07:57.176845+00:00",
-    "price": 3998.02,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider a short position around the current $3,998 level with a target near the $3,864 support. Place a stop\u2011loss just above the nearest resistance at $4,008. Monitor for any reversal candlestick patterns before entry.",
-    "key_levels": {
-      "support": [
-        "$3,863.91"
-      ],
-      "resistance": [
-        "$4,007.72",
-        "$4,085.83"
-      ]
-    },
-    "rsi": 33.42
-  },
-  {
     "timestamp": "2026-10-25T11:28:13.815693+00:00",
     "price": 3998.02,
     "trend_bias": "bearish",
@@ -2828,6 +2812,23 @@
     "price": 3656.81,
     "trend_bias": "bearish",
     "trade_plan": "Given the sell signal, the 24\u201148h plan is to look for short entries near the upper support at $3,629.66 with a target at the lower support $3,528.95. Use a tight stop just above the nearest resistance $3,741.84 to manage risk.",
+    "key_levels": {
+      "support": [
+        "$3,629.66",
+        "$3,528.95"
+      ],
+      "resistance": [
+        "$3,741.84",
+        "$3,842.55"
+      ]
+    },
+    "rsi": 43.52
+  },
+  {
+    "timestamp": "2026-12-19T02:09:39.849580+00:00",
+    "price": 3656.81,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions or protective puts if price breaks below the nearest support at $3,629.66, targeting the next support around $3,528.95. If price rebounds, watch for a quick scalp near the first resistance at $3,741.84 with a tight stop above it.",
     "key_levels": {
       "support": [
         "$3,629.66",

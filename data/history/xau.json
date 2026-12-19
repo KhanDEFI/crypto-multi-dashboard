@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-10-25T16:18:26.906382+00:00",
-    "price": 3998.02,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions or protective puts if price breaks below the $3,950 level, targeting the $3,863.9 support. If price rebounds sharply, watch for a test of the $4,007.7 resistance before exiting.",
-    "key_levels": {
-      "support": [
-        "$3,863.91"
-      ],
-      "resistance": [
-        "$4,007.72",
-        "$4,085.83"
-      ]
-    },
-    "rsi": 33.42
-  },
-  {
     "timestamp": "2026-10-25T19:36:44.462851+00:00",
     "price": 3998.02,
     "trend_bias": "bearish",
@@ -2830,6 +2814,23 @@
     "price": 3656.81,
     "trend_bias": "bearish",
     "trade_plan": "Given the sell signal, consider short positions near the current price with targets at the first support of $3,629.66 and the second at $3,528.95. Use a tight stop above the nearest resistance $3,741.84.",
+    "key_levels": {
+      "support": [
+        "$3,629.66",
+        "$3,528.95"
+      ],
+      "resistance": [
+        "$3,741.84",
+        "$3,842.55"
+      ]
+    },
+    "rsi": 43.52
+  },
+  {
+    "timestamp": "2026-12-19T14:09:49.884677+00:00",
+    "price": 3656.81,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider a short position targeting the nearest support at $3,629.66, with a stop loss just above the first resistance level $3,741.84. Monitor price action for confirmation of continued downside over the next 24\u201148 hours.",
     "key_levels": {
       "support": [
         "$3,629.66",

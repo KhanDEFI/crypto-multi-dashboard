@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-25T22:33:06.558026+00:00",
-    "price": 80450,
-    "trend_bias": "neutral",
-    "trade_plan": "Maintain a tight range\u2011bound strategy; consider short positions near the upper resistance of $81,000 with a stop at $81,600, or long positions near support $79,800 with a stop at $79,200. Aim for small profit targets within the 24\u201148h window.",
-    "key_levels": {
-      "support": [
-        "79,800.00",
-        "79,200.00"
-      ],
-      "resistance": [
-        "81,000.00",
-        "81,600.00"
-      ]
-    },
-    "rsi": 42.94
-  },
-  {
     "timestamp": "2026-10-26T01:09:46.449678+00:00",
     "price": 79956,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 36.64
+  },
+  {
+    "timestamp": "2026-12-19T22:07:49.739952+00:00",
+    "price": 47054,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short\u2011term sell\u2011stop at the 47,800 resistance level with a target near 46,200 support; if price breaks above 48,300, shift to a bullish stance and look for a breakout rally",
+    "key_levels": {
+      "support": [
+        "46,200",
+        "45,500"
+      ],
+      "resistance": [
+        "47,800",
+        "48,300"
+      ]
+    },
+    "rsi": 37.82
   }
 ]

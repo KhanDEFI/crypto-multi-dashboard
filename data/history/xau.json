@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-26T13:05:19.959600+00:00",
-    "price": 4016.63,
-    "trend_bias": "bearish",
-    "trade_plan": "Given the TradingView SELL signal and proximity to the first weekly resistance at $4,054.58, consider a short position with a target near the primary support at $3,918.63. Place a stop just above $4,054.58 to limit downside risk.",
-    "key_levels": {
-      "support": [
-        "$3,918.63",
-        "$3,839.53"
-      ],
-      "resistance": [
-        "$4,054.58",
-        "$4,133.68"
-      ]
-    },
-    "rsi": 35.67
-  },
-  {
     "timestamp": "2026-10-26T19:19:19.284240+00:00",
     "price": 4011.48,
     "trend_bias": "bearish",
@@ -2832,6 +2815,23 @@
     "price": 3656.81,
     "trend_bias": "bearish",
     "trade_plan": "Consider a short position near the current price with a target at the first weekly support of $3,629.66 and a stop loss above the nearest resistance at $3,741.84. Monitor real yield spreads and DXY for confirmation.",
+    "key_levels": {
+      "support": [
+        "$3,629.66",
+        "$3,528.95"
+      ],
+      "resistance": [
+        "$3,741.84",
+        "$3,842.55"
+      ]
+    },
+    "rsi": 43.52
+  },
+  {
+    "timestamp": "2026-12-20T13:18:22.926642+00:00",
+    "price": 3656.81,
+    "trend_bias": "bearish",
+    "trade_plan": "Given the sell signal and declining price, consider short positions near the 3741.84 resistance with a target around the 3629.66 support. Use a tight stop just above 3741.84 to manage risk.",
     "key_levels": {
       "support": [
         "$3,629.66",

@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-26T19:19:19.284240+00:00",
-    "price": 0.914768,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the 0.95 resistance level with targets at the 0.85 and 0.78 supports. If price rebounds above 0.95, flip to a cautious long with a tight stop below 0.95.",
-    "key_levels": {
-      "support": [
-        "0.85",
-        "0.78"
-      ],
-      "resistance": [
-        "0.95",
-        "1.00"
-      ]
-    },
-    "rsi": 38.0
-  },
-  {
     "timestamp": "2026-10-26T23:53:12.593128+00:00",
     "price": 0.914895,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 47.05
+  },
+  {
+    "timestamp": "2026-12-20T18:21:14.117749+00:00",
+    "price": 0.593783,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short\u2011term scalp sell near the 0.59 level with a stop just above 0.62. Target the nearest support at 0.55, and if price rebounds sharply, look for a quick buy near 0.58 with a target of 0.62.",
+    "key_levels": {
+      "support": [
+        "0.55",
+        "0.52"
+      ],
+      "resistance": [
+        "0.62",
+        "0.66"
+      ]
+    },
+    "rsi": 45.36
   }
 ]

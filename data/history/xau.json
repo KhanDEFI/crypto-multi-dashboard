@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-26T23:53:12.593128+00:00",
-    "price": 4005.28,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the current price with a target at the nearest support $3,918.63. Place a stop just above the next resistance $4,054.58 to manage risk. Monitor for any reversal candlestick patterns before entry.",
-    "key_levels": {
-      "support": [
-        "$3,918.63",
-        "$3,839.53"
-      ],
-      "resistance": [
-        "$4,054.58",
-        "$4,133.68"
-      ]
-    },
-    "rsi": 34.91
-  },
-  {
     "timestamp": "2026-10-27T05:04:17.927447+00:00",
     "price": 4011.38,
     "trend_bias": "bearish",
@@ -2832,6 +2815,23 @@
     "price": 3656.81,
     "trend_bias": "bearish",
     "trade_plan": "Given the sell signal and slight downside bias, consider a short position near the current level with a target around the first weekly support at $3,629.66. Place a stop loss just above the nearest resistance at $3,741.84 to manage risk.",
+    "key_levels": {
+      "support": [
+        "$3,629.66",
+        "$3,528.95"
+      ],
+      "resistance": [
+        "$3,741.84",
+        "$3,842.55"
+      ]
+    },
+    "rsi": 43.52
+  },
+  {
+    "timestamp": "2026-12-20T22:23:05.349619+00:00",
+    "price": 3656.81,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the upper resistance around $3,741.84 with a target at the first weekly support $3,629.66. Use a tight stop above $3,750 to manage risk.",
     "key_levels": {
       "support": [
         "$3,629.66",

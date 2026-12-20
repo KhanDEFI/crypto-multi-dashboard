@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-26T23:53:12.593128+00:00",
-    "price": 2319.1,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term long position if price breaks above the 2,350 resistance with volume confirmation, targeting the 2,380 level; otherwise, stay flat or take a small scalp near support at 2,280. Watch for a bounce off the 2,250 floor for a potential reversal.",
-    "key_levels": {
-      "support": [
-        "2,280.00",
-        "2,250.00"
-      ],
-      "resistance": [
-        "2,350.00",
-        "2,380.00"
-      ]
-    },
-    "rsi": 33.45
-  },
-  {
     "timestamp": "2026-10-27T05:04:17.927447+00:00",
     "price": 2311.63,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 48.88
+  },
+  {
+    "timestamp": "2026-12-20T22:23:05.349619+00:00",
+    "price": 1537.35,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider short positions near the 1520 support if price breaks lower, targeting the 1500 level, or long entries around 1550 resistance on a bounce, aiming for 1580. Manage stops tightly within the opposite side of the range.",
+    "key_levels": {
+      "support": [
+        "1520.00",
+        "1500.00"
+      ],
+      "resistance": [
+        "1550.00",
+        "1580.00"
+      ]
+    },
+    "rsi": 48.37
   }
 ]

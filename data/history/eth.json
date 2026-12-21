@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-27T05:04:17.927447+00:00",
-    "price": 2311.63,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short position near the upper resistance if price breaks above $2,340 with a tight stop below $2,320, or a long entry near $2,260 with a stop below $2,210; target the next resistance zone around $2,340",
-    "key_levels": {
-      "support": [
-        "2,260.00",
-        "2,210.00"
-      ],
-      "resistance": [
-        "2,340.00",
-        "2,380.00"
-      ]
-    },
-    "rsi": 32.86
-  },
-  {
     "timestamp": "2026-10-27T10:33:44.141434+00:00",
     "price": 2301.63,
     "trend_bias": "bearish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 48.37
+  },
+  {
+    "timestamp": "2026-12-21T02:02:54.616548+00:00",
+    "price": 1518.81,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider short positions near the 1,560 resistance if price tests it, targeting the 1,470 support; alternatively, buy on a pullback to 1,470 with a tight stop above 1,500 for a potential rebound",
+    "key_levels": {
+      "support": [
+        "1,470.00",
+        "1,430.00"
+      ],
+      "resistance": [
+        "1,560.00",
+        "1,600.00"
+      ]
+    },
+    "rsi": 46.83
   }
 ]

@@ -1,27 +1,27 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3656.81,
-  "change_24h": -1.0,
+  "price": 3668.22,
+  "change_24h": 0.31,
   "market_cap": 0,
-  "rsi": 43.52,
+  "rsi": 44.42,
   "analysis": {
-    "elliott_wave": "Not applicable for gold; no clear Elliott wave pattern observed",
-    "momentum": "Price is down 1% with RSI at 43.5, indicating modest bearish momentum but still near neutral",
+    "elliott_wave": "Not applicable; gold does not exhibit clear Elliott Wave patterns in the short term",
+    "momentum": "Price is marginally higher (+0.31%) with RSI at 44.4, indicating weak upside momentum and a near\u2011neutral stance",
     "key_levels": {
       "support": [
-        "$3,629.66",
-        "$3,528.95"
+        "$3,597.69",
+        "$3,538.56"
       ],
       "resistance": [
-        "$3,741.84",
-        "$3,842.55"
+        "$3,672.57",
+        "$3,731.70"
       ]
     },
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the upper resistance around $3,741.84 with a target at the first weekly support $3,629.66. Use a tight stop above $3,750 to manage risk.",
-    "risk_note": "Watch for a sudden rally if the US dollar weakens or real yields drop, which could invalidate the short bias",
+    "trend_bias": "neutral",
+    "trade_plan": "Given the modest upside and a sell signal on TradingView, consider a short position near the current price with a target at the first weekly support $3,597.69. If price breaks above $3,672.57, flip to a long bias and aim for the next resistance $3,731.70. Use tight stops around the entry level.",
+    "risk_note": "Watch for a sudden rise in real yields or a stronger DXY that could push gold lower, invalidating short setups",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-12-20T22:23:05.349619+00:00"
+  "updated_at": "2026-12-21T02:02:54.616548+00:00"
 }

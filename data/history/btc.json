@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-27T16:38:50.526450+00:00",
-    "price": 80540,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term long position if price breaks above the 81,200 resistance with strong volume, targeting the next resistance near 81,800. If price falls back below 79,800 support, look for a quick scalp short to the 79,200 level.",
-    "key_levels": {
-      "support": [
-        "79,800.00",
-        "79,200.00"
-      ],
-      "resistance": [
-        "81,200.00",
-        "81,800.00"
-      ]
-    },
-    "rsi": 44.11
-  },
-  {
     "timestamp": "2026-10-27T21:18:52.803927+00:00",
     "price": 80633,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 34.83
+  },
+  {
+    "timestamp": "2026-12-21T18:56:18.810302+00:00",
+    "price": 44844,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the 44,200 support with tight stops above 45,200, or wait for a bounce to enter long near 43,600 with targets at 45,200. Monitor price action closely over the next 24\u201148h for break of the 45,200 resistance as a reversal signal.",
+    "key_levels": {
+      "support": [
+        "44,200",
+        "43,600"
+      ],
+      "resistance": [
+        "45,200",
+        "45,800"
+      ]
+    },
+    "rsi": 33.56
   }
 ]

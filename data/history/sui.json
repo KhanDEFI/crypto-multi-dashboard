@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-27T16:38:50.526450+00:00",
-    "price": 0.925889,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term scalp or small\u2011position long if price breaks above $0.98 with confirmation; otherwise, target the nearest support around $0.85 and exit if it fails. Keep position size modest and monitor volume for breakout cues.",
-    "key_levels": {
-      "support": [
-        "0.85",
-        "0.78"
-      ],
-      "resistance": [
-        "0.98",
-        "1.05"
-      ]
-    },
-    "rsi": 39.67
-  },
-  {
     "timestamp": "2026-10-27T21:18:52.803927+00:00",
     "price": 0.923789,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 42.33
+  },
+  {
+    "timestamp": "2026-12-21T18:56:18.810302+00:00",
+    "price": 0.563099,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the 0.55 level with targets at the nearest supports of 0.50 and 0.45. If price rebounds above 0.60, shift to a cautious long stance targeting 0.65.",
+    "key_levels": {
+      "support": [
+        "0.50",
+        "0.45"
+      ],
+      "resistance": [
+        "0.60",
+        "0.65"
+      ]
+    },
+    "rsi": 40.23
   }
 ]

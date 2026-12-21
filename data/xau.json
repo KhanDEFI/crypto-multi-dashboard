@@ -1,13 +1,13 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3668.22,
-  "change_24h": 0.31,
+  "price": 3643.25,
+  "change_24h": -0.37,
   "market_cap": 0,
-  "rsi": 44.42,
+  "rsi": 42.7,
   "analysis": {
-    "elliott_wave": "Not applicable; gold does not exhibit clear Elliott Wave patterns in the short term",
-    "momentum": "Price is marginally higher (+0.31%) with RSI at 44.4, indicating weak upside momentum and a near\u2011neutral stance",
+    "elliott_wave": "Not applicable for gold; no clear Elliott pattern observed",
+    "momentum": "Price slipped 0.37% with RSI at 42.7, indicating weakening momentum and slight oversold bias",
     "key_levels": {
       "support": [
         "$3,597.69",
@@ -18,10 +18,10 @@
         "$3,731.70"
       ]
     },
-    "trend_bias": "neutral",
-    "trade_plan": "Given the modest upside and a sell signal on TradingView, consider a short position near the current price with a target at the first weekly support $3,597.69. If price breaks above $3,672.57, flip to a long bias and aim for the next resistance $3,731.70. Use tight stops around the entry level.",
-    "risk_note": "Watch for a sudden rise in real yields or a stronger DXY that could push gold lower, invalidating short setups",
+    "trend_bias": "bearish",
+    "trade_plan": "Consider a short position around the current price of $3,643 targeting the nearest support at $3,597.7. Place a stop\u2011loss just above the upper weekly resistance $3,672.6. If price breaks above $3,672.6, look to exit or flip to a short on a pullback.",
+    "risk_note": "A rapid rise in the DXY or unexpected dovish central\u2011bank signals could lift real yields and reverse the bearish bias.",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-12-21T02:02:54.616548+00:00"
+  "updated_at": "2026-12-21T08:52:54.508607+00:00"
 }

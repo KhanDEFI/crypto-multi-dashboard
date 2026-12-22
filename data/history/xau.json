@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-27T21:18:52.803927+00:00",
-    "price": 4060.31,
-    "trend_bias": "neutral",
-    "trade_plan": "Given the modest rise and neutral RSI, consider a short\u2011term sell on break below the current price of $4,060.31 with a target at the weekly support $4,054.58. If price holds above $4,060, watch for a retest of $4,133.68 as a potential upside entry.",
-    "key_levels": {
-      "support": [
-        "$4,054.58",
-        "$3,918.63"
-      ],
-      "resistance": [
-        "$4,133.68",
-        "$4,269.63"
-      ]
-    },
-    "rsi": 40.73
-  },
-  {
     "timestamp": "2026-10-28T01:21:25.956050+00:00",
     "price": 4059.83,
     "trend_bias": "bearish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 41.38
+  },
+  {
+    "timestamp": "2026-12-22T01:24:07.569480+00:00",
+    "price": 3608.78,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $3,600 support level with a target around $3,538. Expect further downside if the DXY strengthens and real yields rise. Hold for 24\u201148 hours and exit if price rebounds above $3,620 or RSI crosses above 45.",
+    "key_levels": {
+      "support": [
+        "$3,597.69",
+        "$3,538.56"
+      ],
+      "resistance": [
+        "$3,672.57",
+        "$3,731.70"
+      ]
+    },
+    "rsi": 40.71
   }
 ]

@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-28T08:31:03.661305+00:00",
-    "price": 4051.26,
-    "trend_bias": "bearish",
-    "trade_plan": "Given the sell signal and modest downside bias, consider short positions near the current price with targets at the first support level of $3,918.63. If price rebounds sharply above $4,054.58, flip to a short\u2011cover or long bias with a target near $4,133.68.",
-    "key_levels": {
-      "support": [
-        "$3,918.63",
-        "$3,839.53"
-      ],
-      "resistance": [
-        "$4,054.58",
-        "$4,133.68"
-      ]
-    },
-    "rsi": 40.03
-  },
-  {
     "timestamp": "2026-10-28T16:01:57.498211+00:00",
     "price": 4041.9,
     "trend_bias": "bearish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 39.93
+  },
+  {
+    "timestamp": "2026-12-22T16:44:52.149114+00:00",
+    "price": 3596.15,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider a short position near the current price around $3,596, targeting the nearest support at $3,538.56. Place a stop loss just above the upper resistance $3,597.69 to limit downside risk. Monitor for any reversal candlestick patterns before entry.",
+    "key_levels": {
+      "support": [
+        "$3,538.56",
+        "$3,404.55"
+      ],
+      "resistance": [
+        "$3,597.69",
+        "$3,672.57"
+      ]
+    },
+    "rsi": 39.99
   }
 ]

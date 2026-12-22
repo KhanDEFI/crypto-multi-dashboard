@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-28T08:31:03.661305+00:00",
-    "price": 81310,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term scalp or tight\u2011range trade: sell near the $82,500 resistance if price stalls, and target the $79,800 support; place a stop just above $83,200. If price breaks above $84,000, shift to a bullish bias with a longer stop.",
-    "key_levels": {
-      "support": [
-        "$79,800",
-        "$78,500"
-      ],
-      "resistance": [
-        "$82,500",
-        "$84,000"
-      ]
-    },
-    "rsi": 47.79
-  },
-  {
     "timestamp": "2026-10-28T16:01:57.498211+00:00",
     "price": 80451,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 35.42
+  },
+  {
+    "timestamp": "2026-12-22T16:44:52.149114+00:00",
+    "price": 45413,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short position near the 45,800 resistance with a tight stop just above 46,200; target the nearest support around 44,800. If price breaks above 46,200 convincingly, flip to a bullish breakout trade targeting 47,500.",
+    "key_levels": {
+      "support": [
+        "44,800.00",
+        "44,200.00"
+      ],
+      "resistance": [
+        "45,800.00",
+        "46,200.00"
+      ]
+    },
+    "rsi": 35.35
   }
 ]

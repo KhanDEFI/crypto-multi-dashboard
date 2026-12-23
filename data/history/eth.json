@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-29T20:17:36.729549+00:00",
-    "price": 2311.74,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions or put spreads near the 2250 support if price holds, targeting the 2200 level. If price breaks above 2350 with volume, flip to a bullish breakout trade targeting 2400.",
-    "key_levels": {
-      "support": [
-        "2250.00",
-        "2200.00"
-      ],
-      "resistance": [
-        "2350.00",
-        "2400.00"
-      ]
-    },
-    "rsi": 34.96
-  },
-  {
     "timestamp": "2026-10-30T00:58:46.641537+00:00",
     "price": 2217.23,
     "trend_bias": "bearish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 46.32
+  },
+  {
+    "timestamp": "2026-12-23T21:58:18.696437+00:00",
+    "price": 1515.76,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider short positions near the upper resistance around $1,560 with tight stops above $1,580, or buy on a pullback to the $1,470 support with a target near $1,560; monitor volume for confirmation",
+    "key_levels": {
+      "support": [
+        "$1,470",
+        "$1,430"
+      ],
+      "resistance": [
+        "$1,560",
+        "$1,610"
+      ]
+    },
+    "rsi": 47.19
   }
 ]

@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-28T21:04:26.941778+00:00",
-    "price": 4067.19,
-    "trend_bias": "neutral",
-    "trade_plan": "Given the modest upside and a TradingView SELL signal, consider a short position near the current price with a target at the first weekly support $4,064.58 and a stop just above the nearest resistance $4,133.68. Hold for 24\u201148\u202fhours and adjust if price breaches either level.",
-    "key_levels": {
-      "support": [
-        "$4,054.58",
-        "$3,918.63"
-      ],
-      "resistance": [
-        "$4,133.68",
-        "$4,269.63"
-      ]
-    },
-    "rsi": 41.52
-  },
-  {
     "timestamp": "2026-10-29T00:55:58.266087+00:00",
     "price": 4037.46,
     "trend_bias": "bearish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 40.12
+  },
+  {
+    "timestamp": "2026-12-23T02:19:27.601569+00:00",
+    "price": 3608.89,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the TradingView SELL signal and lackluster momentum, consider short positions near the upper support around $3,600 with a target at $3,538.56, or hold cash if price approaches $3,672.57 resistance. Manage stops just above $3,610 to limit downside.",
+    "key_levels": {
+      "support": [
+        "$3,597.69",
+        "$3,538.56"
+      ],
+      "resistance": [
+        "$3,672.57",
+        "$3,731.70"
+      ]
+    },
+    "rsi": 41.04
   }
 ]

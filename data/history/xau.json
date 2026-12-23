@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-29T00:55:58.266087+00:00",
-    "price": 4037.46,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the $4,037 level with targets at the weekly supports of $3,918.6 and $3,839.5. Keep stops just above the nearest resistance at $4,054.6 to manage risk.",
-    "key_levels": {
-      "support": [
-        "$3,918.63",
-        "$3,839.53"
-      ],
-      "resistance": [
-        "$4,054.58",
-        "$4,133.68"
-      ]
-    },
-    "rsi": 39.12
-  },
-  {
     "timestamp": "2026-10-29T07:05:03.897713+00:00",
     "price": 4035.5,
     "trend_bias": "bearish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 41.04
+  },
+  {
+    "timestamp": "2026-12-23T09:57:58.095897+00:00",
+    "price": 3602.85,
+    "trend_bias": "neutral",
+    "trade_plan": "Maintain a short\u2011term neutral stance; consider a small sell if price breaks below the weekly support at $3,597.69 with a stop just above $3,602.85. If price rallies toward $3,672.57, a cautious long entry could be placed with a tight stop below $3,660.",
+    "key_levels": {
+      "support": [
+        "$3,597.69",
+        "$3,538.56"
+      ],
+      "resistance": [
+        "$3,672.57",
+        "$3,731.70"
+      ]
+    },
+    "rsi": 40.51
   }
 ]

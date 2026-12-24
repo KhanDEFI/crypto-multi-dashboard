@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-30T07:05:58.630201+00:00",
-    "price": 3980.84,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the current price with targets at the weekly supports of $3,918.63 and $3,839.53. If price rebounds above $4,000, shift to a tight stop\u2011loss and look for a short\u2011term reversal trade.",
-    "key_levels": {
-      "support": [
-        "$3,918.63",
-        "$3,839.53"
-      ],
-      "resistance": [
-        "$4,054.58",
-        "$4,133.68"
-      ]
-    },
-    "rsi": 35.06
-  },
-  {
     "timestamp": "2026-10-30T14:07:41.098848+00:00",
     "price": 3909.82,
     "trend_bias": "bearish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 44.64
+  },
+  {
+    "timestamp": "2026-12-24T17:43:37.685435+00:00",
+    "price": 3632.77,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short position if price breaks below the nearest support at $3,597.69, targeting the next support at $3,538.56. If price holds above $3,597.69, look for a reversal trade near the $3,672.57 resistance with a tight stop above it.",
+    "key_levels": {
+      "support": [
+        "$3,597.69",
+        "$3,538.56"
+      ],
+      "resistance": [
+        "$3,672.57",
+        "$3,731.70"
+      ]
+    },
+    "rsi": 43.12
   }
 ]

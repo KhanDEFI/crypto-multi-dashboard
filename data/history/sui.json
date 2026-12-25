@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-31T17:42:58.956806+00:00",
-    "price": 0.901355,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term long position near the current price with a tight stop below $0.85, targeting the first resistance around $0.95. If price breaks below $0.80, shift to a defensive short stance.",
-    "key_levels": {
-      "support": [
-        "0.85",
-        "0.80"
-      ],
-      "resistance": [
-        "0.95",
-        "1.00"
-      ]
-    },
-    "rsi": 40.03
-  },
-  {
     "timestamp": "2026-10-31T21:33:25.763408+00:00",
     "price": 0.900936,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 44.73
+  },
+  {
+    "timestamp": "2026-12-25T22:54:02.616548+00:00",
+    "price": 0.584434,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a small long position near the 0.55 support, targeting the 0.62 resistance; tighten stop just below 0.52. If price breaks below 0.52, flip to a short with a target around 0.48.",
+    "key_levels": {
+      "support": [
+        "0.55",
+        "0.52"
+      ],
+      "resistance": [
+        "0.62",
+        "0.66"
+      ]
+    },
+    "rsi": 45.64
   }
 ]

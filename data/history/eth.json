@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-31T05:39:56.174554+00:00",
-    "price": 2238.99,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider a short position near the $2,230 level with a target at the $2,180 support. If price rebounds sharply above $2,260, flip to a long with a target near $2,300. Manage stops tightly around recent swing points.",
-    "key_levels": {
-      "support": [
-        "$2,180.00",
-        "$2,150.00"
-      ],
-      "resistance": [
-        "$2,260.00",
-        "$2,300.00"
-      ]
-    },
-    "rsi": 29.96
-  },
-  {
     "timestamp": "2026-10-31T12:28:09.566160+00:00",
     "price": 2246.33,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 50.88
+  },
+  {
+    "timestamp": "2026-12-25T10:30:06.478790+00:00",
+    "price": 1605.13,
+    "trend_bias": "bullish",
+    "trade_plan": "Consider a long entry around $1,580 with a target near $1,620 and a stop below $1,550. If price breaks above $1,620, add to the position targeting $1,650.",
+    "key_levels": {
+      "support": [
+        "1580.00",
+        "1550.00"
+      ],
+      "resistance": [
+        "1620.00",
+        "1650.00"
+      ]
+    },
+    "rsi": 54.55
   }
 ]

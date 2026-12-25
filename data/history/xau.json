@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-31T05:39:56.174554+00:00",
-    "price": 3876.6,
-    "trend_bias": "bearish",
-    "trade_plan": "Target short positions if price breaks below the nearest support at $3,879.53, aiming for the next support at $3,624.48. Consider a tight stop just above $3,918.63 resistance to limit upside risk.",
-    "key_levels": {
-      "support": [
-        "$3,839.53",
-        "$3,624.48"
-      ],
-      "resistance": [
-        "$3,918.63",
-        "$4,054.58"
-      ]
-    },
-    "rsi": 29.33
-  },
-  {
     "timestamp": "2026-10-31T12:28:09.566160+00:00",
     "price": 3876.6,
     "trend_bias": "bearish",
@@ -2832,6 +2815,23 @@
     "price": 3636.62,
     "trend_bias": "neutral",
     "trade_plan": "Consider a short position if price breaks below the nearest resistance at $3,672.57, targeting the first support at $3,597.69. Keep the trade short\u2011term (24\u201148h) and exit if price rebounds above $3,672.57.",
+    "key_levels": {
+      "support": [
+        "$3,597.69",
+        "$3,538.56"
+      ],
+      "resistance": [
+        "$3,672.57",
+        "$3,731.70"
+      ]
+    },
+    "rsi": 43.46
+  },
+  {
+    "timestamp": "2026-12-25T17:44:39.967362+00:00",
+    "price": 3636.62,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider a short position near the current price with a target around the first weekly support at $3,597.69. Place a stop\u2011loss just above the nearest resistance at $3,672.57. Monitor price action for a break below $3,597 to confirm the trade.",
     "key_levels": {
       "support": [
         "$3,597.69",

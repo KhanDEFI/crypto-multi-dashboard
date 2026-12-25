@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-31T12:28:09.566160+00:00",
-    "price": 77523,
-    "trend_bias": "neutral",
-    "trade_plan": "Hold existing long positions and consider adding on a pullback to the $76,800 support; target the nearest resistance around $78,200 for a short\u2011term gain. If price breaks below $75,500, shift to a defensive stance or consider a small short position.",
-    "key_levels": {
-      "support": [
-        "$76,800",
-        "$75,500"
-      ],
-      "resistance": [
-        "$78,200",
-        "$79,000"
-      ]
-    },
-    "rsi": 35.84
-  },
-  {
     "timestamp": "2026-10-31T17:42:58.956806+00:00",
     "price": 77513,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 50.61
+  },
+  {
+    "timestamp": "2026-12-25T17:44:39.967362+00:00",
+    "price": 49344,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short position if price breaks below 48,800 with a tight stop above 49,100, targeting the 48,200 support. Alternatively, hold cash and watch for a bounce above 49,800 for a potential long entry.",
+    "key_levels": {
+      "support": [
+        "48,800",
+        "48,200"
+      ],
+      "resistance": [
+        "49,800",
+        "50,300"
+      ]
+    },
+    "rsi": 47.79
   }
 ]

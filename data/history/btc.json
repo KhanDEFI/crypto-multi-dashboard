@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-01T01:09:10.538249+00:00",
-    "price": 77614,
-    "trend_bias": "neutral",
-    "trade_plan": "Watch for a break above $78,200 to confirm a bullish continuation; if price holds above $76,800, consider a small long position with a tight stop. Conversely, if price falls back below $75,500, look for short opportunities on a retest of $74,800.",
-    "key_levels": {
-      "support": [
-        "$76,800",
-        "$75,500"
-      ],
-      "resistance": [
-        "$78,200",
-        "$79,000"
-      ]
-    },
-    "rsi": 36.34
-  },
-  {
     "timestamp": "2026-11-01T07:31:47.252764+00:00",
     "price": 77796,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 48.16
+  },
+  {
+    "timestamp": "2026-12-26T09:57:22.409590+00:00",
+    "price": 48803,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider short positions near the upper resistance around $49,500 with tight stops above $50,200, or long entries near support at $48,200 targeting $49,500. Adjust size based on volatility and monitor price action closely over the next 24-48 hours.",
+    "key_levels": {
+      "support": [
+        "48,200",
+        "47,500"
+      ],
+      "resistance": [
+        "49,500",
+        "50,200"
+      ]
+    },
+    "rsi": 46.5
   }
 ]

@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-01T01:09:10.538249+00:00",
-    "price": 3876.6,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions or sell\u2011stop orders near the $3,918.63 resistance, targeting the first weekly support at $3,839.53. If price rebounds above $3,918, shift to a short\u2011cover or long bias with a target near $4,054.58.",
-    "key_levels": {
-      "support": [
-        "$3,839.53",
-        "$3,624.48"
-      ],
-      "resistance": [
-        "$3,918.63",
-        "$4,054.58"
-      ]
-    },
-    "rsi": 29.33
-  },
-  {
     "timestamp": "2026-11-01T07:31:47.252764+00:00",
     "price": 3876.6,
     "trend_bias": "bearish",
@@ -2832,6 +2815,23 @@
     "price": 3636.62,
     "trend_bias": "neutral",
     "trade_plan": "Given the slight upside and a sell signal on TradingView, consider a short position near the current level with a target at the nearest support $3,597.69 and a stop above the next resistance $3,672.57. Monitor price action for a break of the $3,636.62 level to confirm direction.",
+    "key_levels": {
+      "support": [
+        "$3,597.69",
+        "$3,538.56"
+      ],
+      "resistance": [
+        "$3,672.57",
+        "$3,731.70"
+      ]
+    },
+    "rsi": 43.46
+  },
+  {
+    "timestamp": "2026-12-26T16:24:00.800507+00:00",
+    "price": 3636.62,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the TradingView SELL signal and proximity to the first weekly support, consider a short position near $3,620 with a target at $3,598 and a tight stop above $3,650. If price breaks above $3,650, flip to a long bias targeting $3,672.57.",
     "key_levels": {
       "support": [
         "$3,597.69",

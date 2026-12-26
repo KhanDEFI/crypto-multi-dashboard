@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-01T07:31:47.252764+00:00",
-    "price": 0.903613,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term long position near the 0.90 level with a target around 0.95, placing a stop loss just below the nearest support at 0.85. If price breaks below 0.85, flip to a short with a target near 0.80.",
-    "key_levels": {
-      "support": [
-        "0.85",
-        "0.80"
-      ],
-      "resistance": [
-        "0.95",
-        "1.00"
-      ]
-    },
-    "rsi": 40.55
-  },
-  {
     "timestamp": "2026-11-01T15:07:27.885097+00:00",
     "price": 0.901389,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 44.04
+  },
+  {
+    "timestamp": "2026-12-26T16:24:00.800507+00:00",
+    "price": 0.568487,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the 0.60 resistance level with a target around the 0.53 support. If price breaks above 0.60 with strong volume, flip to a small long targeting 0.65, but keep stops tight.",
+    "key_levels": {
+      "support": [
+        "0.53",
+        "0.48"
+      ],
+      "resistance": [
+        "0.60",
+        "0.65"
+      ]
+    },
+    "rsi": 42.63
   }
 ]

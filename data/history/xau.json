@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-10-31T17:42:58.956806+00:00",
-    "price": 3876.6,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider a short position around the current price with a target at the nearest support $3,839.53 and a stop above the first resistance $3,918.63. If price rebounds sharply, flip to a quick long targeting the next support level.",
-    "key_levels": {
-      "support": [
-        "$3,839.53",
-        "$3,624.48"
-      ],
-      "resistance": [
-        "$3,918.63",
-        "$4,054.58"
-      ]
-    },
-    "rsi": 29.33
-  },
-  {
     "timestamp": "2026-10-31T21:33:25.763408+00:00",
     "price": 3876.6,
     "trend_bias": "bearish",
@@ -2832,6 +2815,23 @@
     "price": 3636.62,
     "trend_bias": "bearish",
     "trade_plan": "Consider a short position if price breaks below the nearest resistance at $3,672.57, targeting the first support at $3,597.69. Place a stop just above $3,672.57 to manage risk.",
+    "key_levels": {
+      "support": [
+        "$3,597.69",
+        "$3,538.56"
+      ],
+      "resistance": [
+        "$3,672.57",
+        "$3,731.70"
+      ]
+    },
+    "rsi": 43.46
+  },
+  {
+    "timestamp": "2026-12-26T02:59:24.884765+00:00",
+    "price": 3636.62,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the TradingView SELL signal and modest upside, consider a short position near the upper resistance around $3,672.5 with a target around the primary support $3,597.7. Use a tight stop just above $3,680 to manage risk.",
     "key_levels": {
       "support": [
         "$3,597.69",

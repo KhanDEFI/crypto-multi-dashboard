@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-01T19:39:45.060829+00:00",
-    "price": 77728,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term long position near the $76,500 support with a target around $78,500 resistance, using a tight stop just below $75,800. Alternatively, a cautious scalping strategy on intraday pull\u2011backs can be employed.",
-    "key_levels": {
-      "support": [
-        "$76,500",
-        "$75,800"
-      ],
-      "resistance": [
-        "$78,500",
-        "$79,200"
-      ]
-    },
-    "rsi": 36.94
-  },
-  {
     "timestamp": "2026-11-01T23:35:39.096902+00:00",
     "price": 78022,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 47.93
+  },
+  {
+    "timestamp": "2026-12-27T00:47:07.257905+00:00",
+    "price": 49334,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short position near the 48,800 support with a tight stop above 49,200, targeting the 48,300 level. Alternatively, if price holds above 49,800, look for a breakout long with a stop below 49,500.",
+    "key_levels": {
+      "support": [
+        "48,800",
+        "48,300"
+      ],
+      "resistance": [
+        "49,800",
+        "50,200"
+      ]
+    },
+    "rsi": 47.79
   }
 ]

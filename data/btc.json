@@ -1,26 +1,26 @@
 {
   "symbol": "BTC",
   "name": "Bitcoin",
-  "price": 50148,
-  "change_24h": 1.5,
-  "market_cap": 1009206031597.8097,
-  "rsi": 50.06,
+  "price": 49246,
+  "change_24h": -0.03,
+  "market_cap": 991238715114.8419,
+  "rsi": 47.55,
   "analysis": {
-    "elliott_wave": "The price appears to be in a 5\u2011wave impulsive uptrend, likely in wave 3 as momentum is strong and price is above the prior wave 1 high.",
-    "momentum": "Price is rising with a modest 1.5% gain and RSI near 50, indicating balanced but slightly bullish momentum.",
+    "elliott_wave": "BTC appears to be in a corrective wave (Wave 2) of a larger impulse, testing the lower half of the prior impulse's range.",
+    "momentum": "Price is flat with a negligible -0.03% move and RSI at 47.55, indicating neutral momentum and no clear short-term bias.",
     "key_levels": {
       "support": [
-        "$48,800",
-        "$47,500"
+        "48,800.00",
+        "48,300.00"
       ],
       "resistance": [
-        "$51,500",
-        "$53,000"
+        "49,500.00",
+        "50,000.00"
       ]
     },
-    "trend_bias": "bullish",
-    "trade_plan": "Enter long near the $48,800 support with a target around $51,500; if price breaks above $51,500, consider adding on a pullback to $50,200. Maintain a stop loss below $47,500.",
-    "risk_note": "Watch for a sudden reversal if RSI spikes above 70 or if macro news triggers a rapid sell\u2011off."
+    "trend_bias": "neutral",
+    "trade_plan": "Hold existing positions and watch for a breakout above $49,500 or a drop below $48,800 to define directional bias. If price breaches resistance, consider a long entry with a tight stop below $49,300; if support fails, look for short opportunities with a stop above $48,900.",
+    "risk_note": "Watch for sudden macro news or regulatory announcements that could trigger rapid volatility and break key levels."
   },
-  "updated_at": "2026-12-27T19:45:54.554462+00:00"
+  "updated_at": "2026-12-27T23:51:54.548362+00:00"
 }

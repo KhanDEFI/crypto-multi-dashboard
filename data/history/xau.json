@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-02T15:51:41.014245+00:00",
-    "price": 3958.83,
-    "trend_bias": "bearish",
-    "trade_plan": "Target the near\u2011term support at $3,943.29 with a short position, aiming for a break toward $3,803.68 if the sell signal holds. Consider a stop just above $4,016.47 to protect against a rapid reversal.",
-    "key_levels": {
-      "support": [
-        "$3,943.29",
-        "$3,803.68"
-      ],
-      "resistance": [
-        "$4,016.47",
-        "$4,156.08"
-      ]
-    },
-    "rsi": 37.95
-  },
-  {
     "timestamp": "2026-11-02T23:29:34.003672+00:00",
     "price": 3944.89,
     "trend_bias": "neutral",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 43.46
+  },
+  {
+    "timestamp": "2026-12-27T23:51:54.548362+00:00",
+    "price": 3626.11,
+    "trend_bias": "bearish",
+    "trade_plan": "Given the sell signal and near-term weakness, consider a short position targeting the first weekly support at $3,572.81, with a stop above the nearest resistance at $3,631.41. Monitor for reversal candlesticks that could invalidate the short.",
+    "key_levels": {
+      "support": [
+        "$3,572.81",
+        "$3,508.99"
+      ],
+      "resistance": [
+        "$3,631.41",
+        "$3,695.23"
+      ]
+    },
+    "rsi": 42.72
   }
 ]

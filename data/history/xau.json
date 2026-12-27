@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-02T06:01:09.796182+00:00",
-    "price": 3913.82,
-    "trend_bias": "bearish",
-    "trade_plan": "Given the sell signal and proximity to the first weekly support at $3,803.68, consider short positions or tighten stops on longs. If price breaks below $3,803.68, target $3,730.50; a bounce above $3,943.29 could trigger a short\u2011cover and upside move toward $4,016.47.",
-    "key_levels": {
-      "support": [
-        "$3,803.68",
-        "$3,730.50"
-      ],
-      "resistance": [
-        "$3,943.29",
-        "$4,016.47"
-      ]
-    },
-    "rsi": 33.51
-  },
-  {
     "timestamp": "2026-11-02T15:51:41.014245+00:00",
     "price": 3958.83,
     "trend_bias": "bearish",
@@ -2832,6 +2815,23 @@
     "price": 3636.62,
     "trend_bias": "neutral",
     "trade_plan": "Given the flat price action and a TradingView SELL signal, consider a short position near the top of the 3672.57 resistance with a tight stop above 3690. Expect a quick profit target around the 3597.69 support within 24\u201148 hours. If price breaks above 3690, flip to a long bias targeting the next resistance level.",
+    "key_levels": {
+      "support": [
+        "$3,597.69",
+        "$3,538.56"
+      ],
+      "resistance": [
+        "$3,672.57",
+        "$3,731.70"
+      ]
+    },
+    "rsi": 43.46
+  },
+  {
+    "timestamp": "2026-12-27T19:45:54.554462+00:00",
+    "price": 3636.62,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the modest upside and neutral RSI, consider a short\u2011term sell or scalp near the current price, targeting the first resistance at $3,672.57 with a stop just above $3,636.62. If price breaks above $3,672.57 with strong volume, flip to a bullish bias and aim for $3,731.70.",
     "key_levels": {
       "support": [
         "$3,597.69",

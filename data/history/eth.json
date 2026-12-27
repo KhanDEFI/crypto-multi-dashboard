@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-02T06:01:09.796182+00:00",
-    "price": 2289.09,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider a short\u2011term sell or scalp near the 2320 resistance if price stalls, with a stop just above 2350. If price breaks above 2350 with volume, look for a bullish entry near 2350 and target the next support around 2250.",
-    "key_levels": {
-      "support": [
-        "2250.00",
-        "2220.00"
-      ],
-      "resistance": [
-        "2320.00",
-        "2350.00"
-      ]
-    },
-    "rsi": 37.36
-  },
-  {
     "timestamp": "2026-11-02T15:51:41.014245+00:00",
     "price": 2284.09,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 52.82
+  },
+  {
+    "timestamp": "2026-12-27T14:36:26.581669+00:00",
+    "price": 1595.33,
+    "trend_bias": "bullish",
+    "trade_plan": "Consider entering long positions near the $1,560 support with a target around $1,620. If price breaks above $1,620, extend the target to $1,660 while tightening stops to breakeven.",
+    "key_levels": {
+      "support": [
+        "$1,560.00",
+        "$1,525.00"
+      ],
+      "resistance": [
+        "$1,620.00",
+        "$1,660.00"
+      ]
+    },
+    "rsi": 53.83
   }
 ]

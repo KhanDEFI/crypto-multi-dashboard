@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-03T06:46:37.007995+00:00",
-    "price": 2247.48,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions or tight-range scalps near the $2,200 support, targeting the $2,150 level with a stop just above $2,210. If price rebounds above $2,250, flip to a bullish bias and look for a retest of $2,300 resistance.",
-    "key_levels": {
-      "support": [
-        "$2,200.00",
-        "$2,150.00"
-      ],
-      "resistance": [
-        "$2,300.00",
-        "$2,350.00"
-      ]
-    },
-    "rsi": 32.9
-  },
-  {
     "timestamp": "2026-11-03T15:06:36.178143+00:00",
     "price": 2281.0,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 52.14
+  },
+  {
+    "timestamp": "2026-12-28T06:30:18.937944+00:00",
+    "price": 1555.62,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider a short position if price breaks below $1,520 with a tight stop above $1,530, targeting the next support around $1,485. Alternatively, if price rebounds above $1,580, look for a long entry with a stop below $1,570 and target $1,610.",
+    "key_levels": {
+      "support": [
+        "$1,520.00",
+        "$1,485.00"
+      ],
+      "resistance": [
+        "$1,580.00",
+        "$1,610.00"
+      ]
+    },
+    "rsi": 49.97
   }
 ]

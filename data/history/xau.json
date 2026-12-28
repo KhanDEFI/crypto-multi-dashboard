@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-02T23:29:34.003672+00:00",
-    "price": 3944.89,
-    "trend_bias": "neutral",
-    "trade_plan": "Given the sell signal and modest downside bias, consider a short position near the current price with a target at the first weekly support $3,943.29 and a stop above the nearest resistance $4,016.47. Monitor real yield movements and DXY for confirmation.",
-    "key_levels": {
-      "support": [
-        "$3,943.29",
-        "$3,803.68"
-      ],
-      "resistance": [
-        "$4,016.47",
-        "$4,156.08"
-      ]
-    },
-    "rsi": 36.68
-  },
-  {
     "timestamp": "2026-11-03T06:46:37.007995+00:00",
     "price": 3916.44,
     "trend_bias": "bearish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 42.72
+  },
+  {
+    "timestamp": "2026-12-28T06:30:18.937944+00:00",
+    "price": 3606.5,
+    "trend_bias": "bearish",
+    "trade_plan": "Given the sell signal, consider a short position near the current price with a target at the first weekly support of $3,572.81. Place a stop\u2011loss just above the nearest resistance at $3,631.41 to manage risk.",
+    "key_levels": {
+      "support": [
+        "$3,572.81",
+        "$3,508.99"
+      ],
+      "resistance": [
+        "$3,631.41",
+        "$3,695.23"
+      ]
+    },
+    "rsi": 41.39
   }
 ]

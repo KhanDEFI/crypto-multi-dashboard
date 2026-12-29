@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-04T09:10:54.268674+00:00",
-    "price": 4045.4,
-    "trend_bias": "bullish",
-    "trade_plan": "Consider a short\u2011term long position near the $4,016 support with a target around $4,156. If price breaks below $4,016, shift to a defensive short or exit. Maintain tight stops around $3,990 to protect against sudden risk-off moves.",
-    "key_levels": {
-      "support": [
-        "$4,016.47",
-        "$3,943.29"
-      ],
-      "resistance": [
-        "$4,156.08",
-        "$4,368.87"
-      ]
-    },
-    "rsi": 46.38
-  },
-  {
     "timestamp": "2026-11-04T17:14:59.200034+00:00",
     "price": 4065.57,
     "trend_bias": "bullish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 37.76
+  },
+  {
+    "timestamp": "2026-12-29T23:37:14.782340+00:00",
+    "price": 3542.01,
+    "trend_bias": "bearish",
+    "trade_plan": "Given the flat price action, strong sell signal, and proximity to the first weekly support at $3,508.99, consider a short position targeting the next support at $3,386.57 with a tight stop just above $3,572.81. Monitor for any reversal candlestick patterns before entry.",
+    "key_levels": {
+      "support": [
+        "$3,508.99",
+        "$3,386.57"
+      ],
+      "resistance": [
+        "$3,572.81",
+        "$3,631.41"
+      ]
+    },
+    "rsi": 37.35
   }
 ]

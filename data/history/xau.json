@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-04T01:20:37.642359+00:00",
-    "price": 3956.02,
-    "trend_bias": "neutral",
-    "trade_plan": "Given the slight upside and bearish TradingView signal, consider a short position near the current level with a target at the nearest support $3,943.29 and a stop above $4,016.47. If price breaks above $4,016.47, shift to a neutral stance or consider a long on retest. Monitor macro cues for rapid shifts.",
-    "key_levels": {
-      "support": [
-        "$3,943.29",
-        "$3,803.68"
-      ],
-      "resistance": [
-        "$4,016.47",
-        "$4,156.08"
-      ]
-    },
-    "rsi": 38.54
-  },
-  {
     "timestamp": "2026-11-04T09:10:54.268674+00:00",
     "price": 4045.4,
     "trend_bias": "bullish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 42.12
+  },
+  {
+    "timestamp": "2026-12-29T17:59:42.114000+00:00",
+    "price": 3549.13,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $3,572.80 resistance if price breaks above with volume, targeting the $3,508.99 support. Alternatively, sell on pull\u2011backs to $3,540 and aim for $3,386 if bearish momentum persists.",
+    "key_levels": {
+      "support": [
+        "$3,508.99",
+        "$3,386.57"
+      ],
+      "resistance": [
+        "$3,572.81",
+        "$3,631.41"
+      ]
+    },
+    "rsi": 37.76
   }
 ]

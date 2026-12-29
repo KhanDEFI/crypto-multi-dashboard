@@ -1,27 +1,27 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3609.71,
-  "change_24h": 0.45,
+  "price": 3549.13,
+  "change_24h": -1.23,
   "market_cap": 0,
-  "rsi": 42.12,
+  "rsi": 37.76,
   "analysis": {
-    "elliott_wave": "Not applicable for gold; no clear Elliott wave pattern identified.",
-    "momentum": "Price is modestly higher with a 0.45% gain, but RSI at 42.12 suggests neutral momentum and limited upside.",
+    "elliott_wave": "Gold is not exhibiting a clear Elliott Wave pattern; price appears in a corrective phase after recent highs.",
+    "momentum": "Price is declining with a -1.23% 24h change and RSI at 37.76, indicating weakening momentum but not yet oversold.",
     "key_levels": {
       "support": [
-        "$3,572.81",
-        "$3,508.99"
+        "$3,508.99",
+        "$3,386.57"
       ],
       "resistance": [
-        "$3,631.41",
-        "$3,695.23"
+        "$3,572.81",
+        "$3,631.41"
       ]
     },
     "trend_bias": "bearish",
-    "trade_plan": "Consider a short position near the current price, targeting the nearest support around $3,600 and a secondary target near $3,570. Use a stop loss just above the upper resistance at $3,630.",
-    "risk_note": "Unexpected safe\u2011haven demand or a sharp DXY rally could push gold higher and invalidate the short bias.",
+    "trade_plan": "Consider short positions near the $3,572.80 resistance if price breaks above with volume, targeting the $3,508.99 support. Alternatively, sell on pull\u2011backs to $3,540 and aim for $3,386 if bearish momentum persists.",
+    "risk_note": "Watch for a sudden rally in safe\u2011haven demand or a sharp DXY decline that could reverse the downtrend.",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-12-29T09:34:18.410891+00:00"
+  "updated_at": "2026-12-29T17:59:42.114000+00:00"
 }

@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-03T20:58:36.850408+00:00",
-    "price": 3921.25,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider a short position if price tests the upper resistance around $3,943. Target the primary weekly support at $3,803.68, with a secondary target near $3,730.50. Manage risk with a stop just above $4,016.47 or above recent swing high.",
-    "key_levels": {
-      "support": [
-        "$3,803.68",
-        "$3,730.50"
-      ],
-      "resistance": [
-        "$3,943.29",
-        "$4,016.47"
-      ]
-    },
-    "rsi": 35.32
-  },
-  {
     "timestamp": "2026-11-04T01:20:37.642359+00:00",
     "price": 3956.02,
     "trend_bias": "neutral",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 41.39
+  },
+  {
+    "timestamp": "2026-12-29T09:34:18.410891+00:00",
+    "price": 3609.71,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider a short position near the current price, targeting the nearest support around $3,600 and a secondary target near $3,570. Use a stop loss just above the upper resistance at $3,630.",
+    "key_levels": {
+      "support": [
+        "$3,572.81",
+        "$3,508.99"
+      ],
+      "resistance": [
+        "$3,631.41",
+        "$3,695.23"
+      ]
+    },
+    "rsi": 42.12
   }
 ]

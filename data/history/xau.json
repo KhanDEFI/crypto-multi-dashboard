@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-03T15:06:36.178143+00:00",
-    "price": 3937.35,
-    "trend_bias": "bearish",
-    "trade_plan": "Given the TradingView SELL signal and weakening momentum, consider short positions near the current level with a target around the first weekly support at $3,803.68. Place a stop\u2011loss just above the nearest resistance at $3,943.29 to manage risk.",
-    "key_levels": {
-      "support": [
-        "$3,803.68",
-        "$3,730.50"
-      ],
-      "resistance": [
-        "$3,943.29",
-        "$4,016.47"
-      ]
-    },
-    "rsi": 36.24
-  },
-  {
     "timestamp": "2026-11-03T20:58:36.850408+00:00",
     "price": 3921.25,
     "trend_bias": "bearish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 40.21
+  },
+  {
+    "timestamp": "2026-12-29T01:53:19.164885+00:00",
+    "price": 3601.96,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the $3,572.80 support with a target around $3,508.90. If price breaks above $3,631.40, flip to a short on the pullback to $3,600.00 with a tighter stop.",
+    "key_levels": {
+      "support": [
+        "$3,572.81",
+        "$3,508.99"
+      ],
+      "resistance": [
+        "$3,631.41",
+        "$3,695.23"
+      ]
+    },
+    "rsi": 41.39
   }
 ]

@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-05T03:29:37.641560+00:00",
-    "price": 4134.16,
-    "trend_bias": "bullish",
-    "trade_plan": "Enter long near the current price with a target around the first resistance at $4,156.08. Place a stop loss just below the nearest support at $4,016.47. Consider scaling out if price approaches the second resistance.",
-    "key_levels": {
-      "support": [
-        "$4,016.47",
-        "$3,943.29"
-      ],
-      "resistance": [
-        "$4,156.08",
-        "$4,368.87"
-      ]
-    },
-    "rsi": 52.75
-  },
-  {
     "timestamp": "2026-11-05T12:19:44.042609+00:00",
     "price": 4128.73,
     "trend_bias": "bullish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 38.61
+  },
+  {
+    "timestamp": "2026-12-30T21:22:50.874021+00:00",
+    "price": 3521.07,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider short positions near the current price targeting the first weekly support at $3,508.99, with a stop above the nearest resistance $3,572.81. If price breaks above $3,572.81, flip to a short on pullback to $3,572.81 or wait for a reversal candle.",
+    "key_levels": {
+      "support": [
+        "$3,508.99",
+        "$3,386.57"
+      ],
+      "resistance": [
+        "$3,572.81",
+        "$3,631.41"
+      ]
+    },
+    "rsi": 36.1
   }
 ]

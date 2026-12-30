@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-04T22:38:58.931887+00:00",
-    "price": 4060.28,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider a short position around the current price with a target at the nearest support $4,016.47 and a stop above the first resistance $4,156.08. Monitor price action for a break below $4,016.47 to confirm the bias.",
-    "key_levels": {
-      "support": [
-        "$4,016.47",
-        "$3,943.29"
-      ],
-      "resistance": [
-        "$4,156.08",
-        "$4,368.87"
-      ]
-    },
-    "rsi": 47.49
-  },
-  {
     "timestamp": "2026-11-05T03:29:37.641560+00:00",
     "price": 4134.16,
     "trend_bias": "bullish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 40.28
+  },
+  {
+    "timestamp": "2026-12-30T15:08:33.246740+00:00",
+    "price": 3554.38,
+    "trend_bias": "bearish",
+    "trade_plan": "Given the STRONG_SELL signal and weakening momentum, consider a short position near the current price with a target at the first weekly support of $3,508.99. Place a stop loss just above the nearest resistance at $3,572.81 to manage risk.",
+    "key_levels": {
+      "support": [
+        "$3,508.99",
+        "$3,386.57"
+      ],
+      "resistance": [
+        "$3,572.81",
+        "$3,631.41"
+      ]
+    },
+    "rsi": 38.61
   }
 ]

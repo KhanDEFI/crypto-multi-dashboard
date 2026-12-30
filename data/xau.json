@@ -1,13 +1,13 @@
 {
   "symbol": "XAU",
   "name": "Gold",
-  "price": 3571.66,
-  "change_24h": 0.84,
+  "price": 3554.38,
+  "change_24h": 0.35,
   "market_cap": 0,
-  "rsi": 40.28,
+  "rsi": 38.61,
   "analysis": {
-    "elliott_wave": "Not applicable; gold\u2019s price action is better described by macro\u2011driven trends rather than Elliott wave patterns.",
-    "momentum": "Price is modestly higher with a 0.84% gain and RSI at 40.28, indicating slight downside bias but still near neutral momentum.",
+    "elliott_wave": "Gold is not exhibiting a clear Elliott Wave pattern; price is in a short-term corrective phase within a broader uptrend",
+    "momentum": "Price is marginally higher with a modest 0.35% gain, but RSI at 38.61 suggests weakening momentum and potential oversold conditions",
     "key_levels": {
       "support": [
         "$3,508.99",
@@ -18,10 +18,10 @@
         "$3,631.41"
       ]
     },
-    "trend_bias": "neutral",
-    "trade_plan": "Given the near\u2011neutral RSI and a TradingView SELL signal, consider a short position near the current price with a target at the first weekly support $3,508.99 and a stop above the nearest resistance $3,572.81. Monitor for any reversal candlestick patterns before entry.",
-    "risk_note": "Watch for a sudden rise in real yields or a DXY pullback that could quickly lift gold above $3,572.81.",
+    "trend_bias": "bearish",
+    "trade_plan": "Given the STRONG_SELL signal and weakening momentum, consider a short position near the current price with a target at the first weekly support of $3,508.99. Place a stop loss just above the nearest resistance at $3,572.81 to manage risk.",
+    "risk_note": "Watch for a sudden rise in safe\u2011haven demand or a dovish shift in Fed policy that could quickly lift gold above $3,572.81",
     "levels_source": "weekly pivots"
   },
-  "updated_at": "2026-12-30T06:24:13.691201+00:00"
+  "updated_at": "2026-12-30T15:08:33.246740+00:00"
 }

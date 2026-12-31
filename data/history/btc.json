@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-05T20:39:29.806384+00:00",
-    "price": 76021,
-    "trend_bias": "bearish",
-    "trade_plan": "Consider short positions near the $73,500 support with tight stops above $74,200, targeting the next support around $71,800. Alternatively, look for a reversal signal near $78,000 resistance to enter a long with stops below $77,000.",
-    "key_levels": {
-      "support": [
-        "$73,500",
-        "$71,800"
-      ],
-      "resistance": [
-        "$78,000",
-        "$80,500"
-      ]
-    },
-    "rsi": 38.61
-  },
-  {
     "timestamp": "2026-11-06T01:32:32.193325+00:00",
     "price": 75974,
     "trend_bias": "bearish",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 45.44
+  },
+  {
+    "timestamp": "2026-12-31T02:41:24.210298+00:00",
+    "price": 50849,
+    "trend_bias": "bullish",
+    "trade_plan": "Consider entering a long position near the $48,500 support with a target around $52,500 resistance; tighten stop\u2011loss just below $47,200. Monitor for a potential pullback into wave\u20114 territory before extending higher.",
+    "key_levels": {
+      "support": [
+        "$48,500",
+        "$47,200"
+      ],
+      "resistance": [
+        "$52,500",
+        "$54,000"
+      ]
+    },
+    "rsi": 52.91
   }
 ]

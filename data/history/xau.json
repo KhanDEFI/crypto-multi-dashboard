@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T01:32:32.193325+00:00",
-    "price": 4065.32,
-    "trend_bias": "bearish",
-    "trade_plan": "Given the SELL signal, aim for a short position near the current level with a target around the first weekly support at $4,016.47. Place a stop\u2011loss just above the nearest resistance at $4,156.08 to manage risk.",
-    "key_levels": {
-      "support": [
-        "$4,016.47",
-        "$3,943.29"
-      ],
-      "resistance": [
-        "$4,156.08",
-        "$4,368.87"
-      ]
-    },
-    "rsi": 47.91
-  },
-  {
     "timestamp": "2026-11-06T09:23:41.704787+00:00",
     "price": 4078.08,
     "trend_bias": "neutral",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 39.09
+  },
+  {
+    "timestamp": "2026-12-31T18:44:18.078693+00:00",
+    "price": 3579.08,
+    "trend_bias": "bearish",
+    "trade_plan": "Consider a short position near the upper resistance around $3,630 with a target at the first weekly support $3,572.8. Use a stop just above $3,640. Hold for 24\u201148\u202fhours pending confirmation from price action.",
+    "key_levels": {
+      "support": [
+        "$3,572.81",
+        "$3,508.99"
+      ],
+      "resistance": [
+        "$3,631.41",
+        "$3,695.23"
+      ]
+    },
+    "rsi": 41.77
   }
 ]

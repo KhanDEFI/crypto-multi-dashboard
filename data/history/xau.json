@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-05T20:39:29.806384+00:00",
-    "price": 4103.94,
-    "trend_bias": "neutral",
-    "trade_plan": "Maintain a flat position or small long bias if price breaks above $4,156.08 with confirmation; consider a short if it falls back through $4,016.47 and shows lack of buying pressure. Watch for macro cues such as DXY strength or real yield shifts over the next 24\u201148 hours.",
-    "key_levels": {
-      "support": [
-        "$4,016.47",
-        "$3,943.29"
-      ],
-      "resistance": [
-        "$4,156.08",
-        "$4,368.87"
-      ]
-    },
-    "rsi": 50.73
-  },
-  {
     "timestamp": "2026-11-06T01:32:32.193325+00:00",
     "price": 4065.32,
     "trend_bias": "bearish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 37.86
+  },
+  {
+    "timestamp": "2026-12-31T10:53:31.618721+00:00",
+    "price": 3551.3,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the near\u2011neutral momentum and TradingView SELL signal, consider a short position near the current price with a target at the first support $3,508.99 and a stop loss above the nearest resistance $3,572.81. Monitor for reversal candlesticks or RSI crossing above 40 to adjust.",
+    "key_levels": {
+      "support": [
+        "$3,508.99",
+        "$3,386.57"
+      ],
+      "resistance": [
+        "$3,572.81",
+        "$3,631.41"
+      ]
+    },
+    "rsi": 39.09
   }
 ]

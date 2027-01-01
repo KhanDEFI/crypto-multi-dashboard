@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T17:29:06.937565+00:00",
-    "price": 4059.87,
-    "trend_bias": "bearish",
-    "trade_plan": "Given the sell signal and slight downside, consider a short position near the current level with a target around the first weekly support at $4,016.5. Place a stop just above the nearest resistance at $4,156.1 to manage risk.",
-    "key_levels": {
-      "support": [
-        "$4,016.47",
-        "$3,943.29"
-      ],
-      "resistance": [
-        "$4,156.08",
-        "$4,368.87"
-      ]
-    },
-    "rsi": 47.52
-  },
-  {
     "timestamp": "2026-11-06T23:07:44.749366+00:00",
     "price": 4070.69,
     "trend_bias": "neutral",
@@ -2832,6 +2815,23 @@
     "price": 3576.75,
     "trend_bias": "bearish",
     "trade_plan": "Given the TradingView SELL signal and weakening RSI, consider short positions near the current price with a target at the first weekly support of $3,572.81. Place a stop\u2011loss just above the next resistance at $3,631.41.",
+    "key_levels": {
+      "support": [
+        "$3,572.81",
+        "$3,508.99"
+      ],
+      "resistance": [
+        "$3,631.41",
+        "$3,695.23"
+      ]
+    },
+    "rsi": 41.56
+  },
+  {
+    "timestamp": "2027-01-01T08:18:02.468736+00:00",
+    "price": 3576.75,
+    "trend_bias": "bearish",
+    "trade_plan": "Given the SELL signal and weakening momentum, consider short positions near the 3572.81 support, targeting the next resistance at 3631.41 if price rebounds, or exit if price breaks above 3631.41. Use tight stops above the nearest support level.",
     "key_levels": {
       "support": [
         "$3,572.81",

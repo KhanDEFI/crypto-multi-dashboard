@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T23:07:44.749366+00:00",
-    "price": 75825,
-    "trend_bias": "neutral",
-    "trade_plan": "Consider buying on a dip near $74,800 with a target around $76,500, holding for 24\u201148h. If price breaks below $73,500, shift to a short bias or exit long positions.",
-    "key_levels": {
-      "support": [
-        "$74,800",
-        "$73,500"
-      ],
-      "resistance": [
-        "$76,500",
-        "$78,000"
-      ]
-    },
-    "rsi": 38.17
-  },
-  {
     "timestamp": "2026-11-07T02:47:23.601993+00:00",
     "price": 75978,
     "trend_bias": "neutral",
@@ -2854,5 +2837,22 @@
       ]
     },
     "rsi": 48.65
+  },
+  {
+    "timestamp": "2027-01-01T08:18:02.468736+00:00",
+    "price": 49353,
+    "trend_bias": "neutral",
+    "trade_plan": "Consider short positions near the $47,800 support with a tight stop above $48,200, targeting the next support at $46,500. If price rebounds above $49,500, flip to a long bias targeting $50,200.",
+    "key_levels": {
+      "support": [
+        "$47,800",
+        "$46,500"
+      ],
+      "resistance": [
+        "$50,200",
+        "$51,500"
+      ]
+    },
+    "rsi": 48.51
   }
 ]

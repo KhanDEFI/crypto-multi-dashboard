@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T23:07:44.749366+00:00",
-    "price": 4070.69,
-    "trend_bias": "neutral",
-    "trade_plan": "Hold current positions and watch for a break of the $4,016.47 support level. If price holds above that, consider a short\u2011term long entry near $4,050 with a target at $4,156.08. Conversely, a clear break below $4,016.47 could trigger a short with a stop at $4,050 and target near $3,943.29.",
-    "key_levels": {
-      "support": [
-        "$4,016.47",
-        "$3,943.29"
-      ],
-      "resistance": [
-        "$4,156.08",
-        "$4,368.87"
-      ]
-    },
-    "rsi": 48.29
-  },
-  {
     "timestamp": "2026-11-07T02:47:23.601993+00:00",
     "price": 4070.69,
     "trend_bias": "neutral",
@@ -2832,6 +2815,23 @@
     "price": 3576.75,
     "trend_bias": "bearish",
     "trade_plan": "Given the SELL signal and weakening momentum, consider short positions near the 3572.81 support, targeting the next resistance at 3631.41 if price rebounds, or exit if price breaks above 3631.41. Use tight stops above the nearest support level.",
+    "key_levels": {
+      "support": [
+        "$3,572.81",
+        "$3,508.99"
+      ],
+      "resistance": [
+        "$3,631.41",
+        "$3,695.23"
+      ]
+    },
+    "rsi": 41.56
+  },
+  {
+    "timestamp": "2027-01-01T17:23:56.590785+00:00",
+    "price": 3576.75,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the modest upside and neutral RSI, consider a short-term sell or tighten stops near the nearest support at $3,572.81. Watch for a break below support to confirm bearish bias, otherwise hold off on new long entries.",
     "key_levels": {
       "support": [
         "$3,572.81",

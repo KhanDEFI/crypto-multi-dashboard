@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T09:23:41.704787+00:00",
-    "price": 4078.08,
-    "trend_bias": "neutral",
-    "trade_plan": "Hold current positions and watch for a break of the nearest support at $4,016.47 or resistance at $4,156.08. If price holds above $4,016.47, consider a modest long with a stop just below $4,000. If it falls through, look for short opportunities near $3,943.29 support.",
-    "key_levels": {
-      "support": [
-        "$4,016.47",
-        "$3,943.29"
-      ],
-      "resistance": [
-        "$4,156.08",
-        "$4,368.87"
-      ]
-    },
-    "rsi": 48.84
-  },
-  {
     "timestamp": "2026-11-06T17:29:06.937565+00:00",
     "price": 4059.87,
     "trend_bias": "bearish",
@@ -2843,5 +2826,22 @@
       ]
     },
     "rsi": 41.77
+  },
+  {
+    "timestamp": "2027-01-01T00:34:00.800356+00:00",
+    "price": 3576.75,
+    "trend_bias": "bearish",
+    "trade_plan": "Given the TradingView SELL signal and weakening RSI, consider short positions near the current price with a target at the first weekly support of $3,572.81. Place a stop\u2011loss just above the next resistance at $3,631.41.",
+    "key_levels": {
+      "support": [
+        "$3,572.81",
+        "$3,508.99"
+      ],
+      "resistance": [
+        "$3,631.41",
+        "$3,695.23"
+      ]
+    },
+    "rsi": 41.56
   }
 ]

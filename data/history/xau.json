@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-07T02:47:23.601993+00:00",
-    "price": 4070.69,
-    "trend_bias": "neutral",
-    "trade_plan": "Maintain a flat position or tight range trade around the current price. Consider buying near the $4,016 support if price shows a bounce, targeting the $4,156 resistance. Place stop-loss just below $3,943 to limit downside.",
-    "key_levels": {
-      "support": [
-        "$4,016.47",
-        "$3,943.29"
-      ],
-      "resistance": [
-        "$4,156.08",
-        "$4,368.87"
-      ]
-    },
-    "rsi": 48.29
-  },
-  {
     "timestamp": "2026-11-07T10:07:26.104718+00:00",
     "price": 4070.69,
     "trend_bias": "neutral",
@@ -2832,6 +2815,23 @@
     "price": 3576.75,
     "trend_bias": "neutral",
     "trade_plan": "Given the modest upside and neutral RSI, consider a short-term sell or tighten stops near the nearest support at $3,572.81. Watch for a break below support to confirm bearish bias, otherwise hold off on new long entries.",
+    "key_levels": {
+      "support": [
+        "$3,572.81",
+        "$3,508.99"
+      ],
+      "resistance": [
+        "$3,631.41",
+        "$3,695.23"
+      ]
+    },
+    "rsi": 41.56
+  },
+  {
+    "timestamp": "2027-01-01T23:36:39.172366+00:00",
+    "price": 3576.75,
+    "trend_bias": "bearish",
+    "trade_plan": "Given the SELL signal and weakening momentum, consider short positions near the current price with a target at the first weekly support of $3,572.81. Place a stop just above the nearest resistance at $3,631.41 to manage risk.",
     "key_levels": {
       "support": [
         "$3,572.81",

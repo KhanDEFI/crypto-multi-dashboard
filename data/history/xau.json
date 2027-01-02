@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-07T10:07:26.104718+00:00",
-    "price": 4070.69,
-    "trend_bias": "neutral",
-    "trade_plan": "Maintain a short\u2011term neutral stance; consider a small sell on breaks below the $4,016.47 support with a target near $3,943.29, or a buy on a clear break above $4,156.08 aiming for $4,368.87. Keep positions tight given limited directional bias.",
-    "key_levels": {
-      "support": [
-        "$4,016.47",
-        "$3,943.29"
-      ],
-      "resistance": [
-        "$4,156.08",
-        "$4,368.87"
-      ]
-    },
-    "rsi": 48.29
-  },
-  {
     "timestamp": "2026-11-07T16:25:59.397773+00:00",
     "price": 4070.69,
     "trend_bias": "neutral",
@@ -2832,6 +2815,23 @@
     "price": 3576.75,
     "trend_bias": "bearish",
     "trade_plan": "Given the SELL signal and weakening momentum, consider short positions near the current price with a target at the first weekly support of $3,572.81. Place a stop just above the nearest resistance at $3,631.41 to manage risk.",
+    "key_levels": {
+      "support": [
+        "$3,572.81",
+        "$3,508.99"
+      ],
+      "resistance": [
+        "$3,631.41",
+        "$3,695.23"
+      ]
+    },
+    "rsi": 41.56
+  },
+  {
+    "timestamp": "2027-01-02T06:12:04.369847+00:00",
+    "price": 3576.75,
+    "trend_bias": "neutral",
+    "trade_plan": "Given the modest rise and neutral RSI, consider a short\u2011term sell if price breaks below the nearest support at $3,572.81, targeting $3,508.99. If price holds above $3,572.81, look for a pull\u2011back toward $3,631.41 before re\u2011entering long positions.",
     "key_levels": {
       "support": [
         "$3,572.81",
